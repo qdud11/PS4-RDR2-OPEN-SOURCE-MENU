@@ -37,4 +37,7 @@ look for ```OFF_NETWORK_IS_IN_SESSION``` in features.c and delete blocks contain
 
 and add // at the beginning the online/offline check would be disabled 
 
+ai went rouge when i compiled it to a zip it added online offline check not in the mood to remove them just do what the instruction above says
 enjoy
+
+

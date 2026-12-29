@@ -25,3 +25,12 @@ The PRX, ELF, OELF, object files, and response file are written to `build/`. The
 
 The Recovery, balance-setting, ped-spawning, and teleport actions added here are Story Mode-gated. Online role ranks, online XP, award grants, and online gold actions are not included.
 please note this is just a enhanced build of cowboymenu 
+
+
+
+##to disable offline/online check 
+look for `OFF_NETWORK_IS_IN_SESSION` in features.c and delete blocks containing the check. 
++ offsets.h look for `#define OFF_NETWORK_IS_IN_SESSION                           0x2005100ULL   // 0xCA97246103B63917 NETWORK_IS_IN_SESSION`
+and add // at the beginning the online/offline check would be disabled 
+
+enjoy

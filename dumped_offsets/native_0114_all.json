@@ -1,0 +1,3660 @@
+{
+  "input": "eboot_console_0114.bin",
+  "sha256": "5a04b6f3650061334f890316e448054cf4b3725ca1e7b06c40674579626b3832",
+  "size": 139018876,
+  "claimed_title_id": "CUSA15698",
+  "claimed_version": "01.14",
+  "label_provenance": "Command-line labels are annotations; ELF metadata does not verify title ID or game version.",
+  "elf": {
+    "type": 65040,
+    "machine": 62,
+    "entry": 128,
+    "program_header_offset": 64,
+    "program_header_count": 11,
+    "type_hex": "0xfe10",
+    "entry_hex": "0x80"
+  },
+  "segments": [
+    {
+      "index": 0,
+      "offset": 16384,
+      "vaddr": 0,
+      "filesz": 122978440,
+      "memsz": 122978440,
+      "flags": 5,
+      "align": 16384,
+      "offset_hex": "0x4000",
+      "vaddr_hex": "0x0",
+      "filesz_hex": "0x7548088",
+      "memsz_hex": "0x7548088",
+      "flags_hex": "0x5"
+    },
+    {
+      "index": 2,
+      "offset": 126533632,
+      "vaddr": 126517248,
+      "filesz": 2799072,
+      "memsz": 32030769,
+      "flags": 6,
+      "align": 16384,
+      "offset_hex": "0x78ac000",
+      "vaddr_hex": "0x78a8000",
+      "filesz_hex": "0x2ab5e0",
+      "memsz_hex": "0x1e8c031",
+      "flags_hex": "0x6"
+    }
+  ],
+  "summary": {
+    "native_count": 199,
+    "resolved": 197,
+    "ambiguous": 0,
+    "missing": 2,
+    "critical_resolved": 13,
+    "critical_total": 13,
+    "critical_natives": [
+      "NAT_GET_FRAME_COUNT",
+      "NAT_GET_PLAYER_PED",
+      "NAT_PLAYER_ID",
+      "NAT_PLAYER_PED_ID",
+      "NAT_DOES_ENTITY_EXIST",
+      "NAT_DRAW_RECT",
+      "NAT_VAR_STRING",
+      "NAT_BG_DISPLAY_TEXT",
+      "NAT_IS_CONTROL_PRESSED",
+      "NAT_IS_DISABLED_CONTROL_PRESSED",
+      "NAT_IS_DISABLED_CONTROL_JUST_PRESSED",
+      "NAT_DISABLE_CONTROL_ACTION",
+      "NAT_SET_INPUT_EXCLUSIVE"
+    ]
+  },
+  "natives": [
+    {
+      "id": "NAT_GET_FRAME_COUNT",
+      "name": "GET_FRAME_COUNT",
+      "hash": "0x77DFA958FCF100C1",
+      "fallback_offset": "0x1F7F9A0",
+      "status": "resolved",
+      "offset": "0x1F7F9A0",
+      "candidates": [
+        {
+          "offset": "0x1F7F9A0",
+          "file_offset": "0x1F839A0",
+          "anchor_offset": "0x1F640B7",
+          "anchor_file_offset": "0x1F680B7",
+          "hash": "0x77DFA958FCF100C1",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_GAME_TIMER",
+      "name": "GET_GAME_TIMER",
+      "hash": "0x4F67E8ECA7D3F667",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1F7F8B0",
+      "candidates": [
+        {
+          "offset": "0x1F7F8B0",
+          "file_offset": "0x1F838B0",
+          "anchor_offset": "0x1F63337",
+          "anchor_file_offset": "0x1F67337",
+          "hash": "0x4F67E8ECA7D3F667",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_PLAYER_PED",
+      "name": "GET_PLAYER_PED",
+      "hash": "0x275F255ED201B937",
+      "fallback_offset": "0x21B9140",
+      "status": "resolved",
+      "offset": "0x21B9140",
+      "candidates": [
+        {
+          "offset": "0x21B9140",
+          "file_offset": "0x21BD140",
+          "anchor_offset": "0x218AAF7",
+          "anchor_file_offset": "0x218EAF7",
+          "hash": "0x275F255ED201B937",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_PLAYER_ID",
+      "name": "PLAYER_ID",
+      "hash": "0x217E9DC48139933D",
+      "fallback_offset": "0x21BDAA0",
+      "status": "resolved",
+      "offset": "0x21BDAA0",
+      "candidates": [
+        {
+          "offset": "0x21BDAA0",
+          "file_offset": "0x21C1AA0",
+          "anchor_offset": "0x2196497",
+          "anchor_file_offset": "0x219A497",
+          "hash": "0x217E9DC48139933D",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_PLAYER_PED_ID",
+      "name": "PLAYER_PED_ID",
+      "hash": "0x96275889B8E0EE0",
+      "fallback_offset": "0x21BDAC0",
+      "status": "resolved",
+      "offset": "0x21BDAC0",
+      "candidates": [
+        {
+          "offset": "0x21BDAC0",
+          "file_offset": "0x21C1AC0",
+          "anchor_offset": "0x2196647",
+          "anchor_file_offset": "0x219A647",
+          "hash": "0x96275889B8E0EE0",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_DOES_ENTITY_EXIST",
+      "name": "DOES_ENTITY_EXIST",
+      "hash": "0xD42BD6EB2E0F1677",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1E5A450",
+      "candidates": [
+        {
+          "offset": "0x1E5A450",
+          "file_offset": "0x1E5E450",
+          "anchor_offset": "0x1E3AD17",
+          "anchor_file_offset": "0x1E3ED17",
+          "hash": "0xD42BD6EB2E0F1677",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_IS_ENTITY_DEAD",
+      "name": "IS_ENTITY_DEAD",
+      "hash": "0x7D5B1F88E7504BBA",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1E5E300",
+      "candidates": [
+        {
+          "offset": "0x1E5E300",
+          "file_offset": "0x1E62300",
+          "anchor_offset": "0x1E42847",
+          "anchor_file_offset": "0x1E46847",
+          "hash": "0x7D5B1F88E7504BBA",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_ENTITY_COORDS",
+      "name": "GET_ENTITY_COORDS",
+      "hash": "0xA86D5F069399F44D",
+      "fallback_offset": "0x1E5B2E0",
+      "status": "resolved",
+      "offset": "0x1E5B2E0",
+      "candidates": [
+        {
+          "offset": "0x1E5B2E0",
+          "file_offset": "0x1E5F2E0",
+          "anchor_offset": "0x1E3CB77",
+          "anchor_file_offset": "0x1E40B77",
+          "hash": "0xA86D5F069399F44D",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_ENTITY_HEADING",
+      "name": "GET_ENTITY_HEADING",
+      "hash": "0xC230DD956E2F5507",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1E5B7B0",
+      "candidates": [
+        {
+          "offset": "0x1E5B7B0",
+          "file_offset": "0x1E5F7B0",
+          "anchor_offset": "0x1E3D3E7",
+          "anchor_file_offset": "0x1E413E7",
+          "hash": "0xC230DD956E2F5507",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_ENTITY_COORDS",
+      "name": "SET_ENTITY_COORDS",
+      "hash": "0x6843DA7060A026B",
+      "fallback_offset": "0x1E63470",
+      "status": "resolved",
+      "offset": "0x1E63470",
+      "candidates": [
+        {
+          "offset": "0x1E63470",
+          "file_offset": "0x1E67470",
+          "anchor_offset": "0x1E4D977",
+          "anchor_file_offset": "0x1E51977",
+          "hash": "0x6843DA7060A026B",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_ENTITY_COORDS_NO_OFFSET",
+      "name": "SET_ENTITY_COORDS_NO_OFFSET",
+      "hash": "0x239A3351AC1DA385",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1E634C0",
+      "candidates": [
+        {
+          "offset": "0x1E634C0",
+          "file_offset": "0x1E674C0",
+          "anchor_offset": "0x1E4DB27",
+          "anchor_file_offset": "0x1E51B27",
+          "hash": "0x239A3351AC1DA385",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_ENTITY_HEADING",
+      "name": "SET_ENTITY_HEADING",
+      "hash": "0xCF2B9C0645C4651B",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1E63510",
+      "candidates": [
+        {
+          "offset": "0x1E63510",
+          "file_offset": "0x1E67510",
+          "anchor_offset": "0x1E4DE87",
+          "anchor_file_offset": "0x1E51E87",
+          "hash": "0xCF2B9C0645C4651B",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_ENTITY_HEALTH",
+      "name": "GET_ENTITY_HEALTH",
+      "hash": "0x82368787EA73C0F7",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1E5B920",
+      "candidates": [
+        {
+          "offset": "0x1E5B920",
+          "file_offset": "0x1E5F920",
+          "anchor_offset": "0x1E3D597",
+          "anchor_file_offset": "0x1E41597",
+          "hash": "0x82368787EA73C0F7",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_ENTITY_HEALTH",
+      "name": "SET_ENTITY_HEALTH",
+      "hash": "0xAC2767ED8BDFAB15",
+      "fallback_offset": "0x1E635D0",
+      "status": "resolved",
+      "offset": "0x1E635D0",
+      "candidates": [
+        {
+          "offset": "0x1E635D0",
+          "file_offset": "0x1E675D0",
+          "anchor_offset": "0x1E4E397",
+          "anchor_file_offset": "0x1E52397",
+          "hash": "0xAC2767ED8BDFAB15",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_ENTITY_MAX_HEALTH",
+      "name": "GET_ENTITY_MAX_HEALTH",
+      "hash": "0x15D757606D170C3C",
+      "fallback_offset": "0x1E5BAA0",
+      "status": "resolved",
+      "offset": "0x1E5BAA0",
+      "candidates": [
+        {
+          "offset": "0x1E5BAA0",
+          "file_offset": "0x1E5FAA0",
+          "anchor_offset": "0x1E3DAA7",
+          "anchor_file_offset": "0x1E41AA7",
+          "hash": "0x15D757606D170C3C",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_ENTITY_MAX_HEALTH",
+      "name": "SET_ENTITY_MAX_HEALTH",
+      "hash": "0x166E7CF68597D8B5",
+      "fallback_offset": "0x1E5BBC0",
+      "status": "resolved",
+      "offset": "0x1E5BBC0",
+      "candidates": [
+        {
+          "offset": "0x1E5BBC0",
+          "file_offset": "0x1E5FBC0",
+          "anchor_offset": "0x1E3DC57",
+          "anchor_file_offset": "0x1E41C57",
+          "hash": "0x166E7CF68597D8B5",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_ENTITY_INVINCIBLE",
+      "name": "SET_ENTITY_INVINCIBLE",
+      "hash": "0xA5C38736C426FCB8",
+      "fallback_offset": "0x1E635F0",
+      "status": "resolved",
+      "offset": "0x1E635F0",
+      "candidates": [
+        {
+          "offset": "0x1E635F0",
+          "file_offset": "0x1E675F0",
+          "anchor_offset": "0x1E4E547",
+          "anchor_file_offset": "0x1E52547",
+          "hash": "0xA5C38736C426FCB8",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_ENTITY_CAN_BE_DAMAGED",
+      "name": "SET_ENTITY_CAN_BE_DAMAGED",
+      "hash": "0xD06D522B90E861F",
+      "fallback_offset": "0x1E63140",
+      "status": "resolved",
+      "offset": "0x1E63140",
+      "candidates": [
+        {
+          "offset": "0x1E63140",
+          "file_offset": "0x1E67140",
+          "anchor_offset": "0x1E4CBF7",
+          "anchor_file_offset": "0x1E50BF7",
+          "hash": "0xD06D522B90E861F",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_ENTITY_PROOFS",
+      "name": "SET_ENTITY_PROOFS",
+      "hash": "0xFAEE099C6F890BB8",
+      "fallback_offset": "0x1E63E90",
+      "status": "resolved",
+      "offset": "0x1E63E90",
+      "candidates": [
+        {
+          "offset": "0x1E63E90",
+          "file_offset": "0x1E67E90",
+          "anchor_offset": "0x1E4FB37",
+          "anchor_file_offset": "0x1E53B37",
+          "hash": "0xFAEE099C6F890BB8",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_ENTITY_VISIBLE",
+      "name": "SET_ENTITY_VISIBLE",
+      "hash": "0x1794B4FCC84D812F",
+      "fallback_offset": "0x1E640F0",
+      "status": "resolved",
+      "offset": "0x1E640F0",
+      "candidates": [
+        {
+          "offset": "0x1E640F0",
+          "file_offset": "0x1E680F0",
+          "anchor_offset": "0x1E503A7",
+          "anchor_file_offset": "0x1E543A7",
+          "hash": "0x1794B4FCC84D812F",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_ENTITY_ALPHA",
+      "name": "SET_ENTITY_ALPHA",
+      "hash": "0xDF7692B1D9E7BA7",
+      "fallback_offset": "0x1E645C0",
+      "status": "resolved",
+      "offset": "0x1E645C0",
+      "candidates": [
+        {
+          "offset": "0x1E645C0",
+          "file_offset": "0x1E685C0",
+          "anchor_offset": "0x1E50F77",
+          "anchor_file_offset": "0x1E54F77",
+          "hash": "0xDF7692B1D9E7BA7",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_RESET_ENTITY_ALPHA",
+      "name": "RESET_ENTITY_ALPHA",
+      "hash": "0x744B9EF44779D9AB",
+      "fallback_offset": "0x1E64770",
+      "status": "resolved",
+      "offset": "0x1E64770",
+      "candidates": [
+        {
+          "offset": "0x1E64770",
+          "file_offset": "0x1E68770",
+          "anchor_offset": "0x1E512D7",
+          "anchor_file_offset": "0x1E552D7",
+          "hash": "0x744B9EF44779D9AB",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_ENTITY_COLLISION",
+      "name": "SET_ENTITY_COLLISION",
+      "hash": "0xF66F820909453B8C",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1E63420",
+      "candidates": [
+        {
+          "offset": "0x1E63420",
+          "file_offset": "0x1E67420",
+          "anchor_offset": "0x1E4D617",
+          "anchor_file_offset": "0x1E51617",
+          "hash": "0xF66F820909453B8C",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_ENTITY_VELOCITY",
+      "name": "SET_ENTITY_VELOCITY",
+      "hash": "0x1C99BB7B6E96D16F",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1E64320",
+      "candidates": [
+        {
+          "offset": "0x1E64320",
+          "file_offset": "0x1E68320",
+          "anchor_offset": "0x1E508B7",
+          "anchor_file_offset": "0x1E548B7",
+          "hash": "0x1C99BB7B6E96D16F",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_ENTITY_HAS_GRAVITY",
+      "name": "SET_ENTITY_HAS_GRAVITY",
+      "hash": "0xCEDB728A1083FA7",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1E64430",
+      "candidates": [
+        {
+          "offset": "0x1E64430",
+          "file_offset": "0x1E68430",
+          "anchor_offset": "0x1E50A67",
+          "anchor_file_offset": "0x1E54A67",
+          "hash": "0xCEDB728A1083FA7",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_GRAVITY",
+      "name": "SET_PED_GRAVITY",
+      "hash": "0x9FF447B6B6AD960A",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x21227F0",
+      "candidates": [
+        {
+          "offset": "0x21227F0",
+          "file_offset": "0x21267F0",
+          "anchor_offset": "0x20BB207",
+          "anchor_file_offset": "0x20BF207",
+          "hash": "0x9FF447B6B6AD960A",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_FREEZE_ENTITY_POSITION",
+      "name": "FREEZE_ENTITY_POSITION",
+      "hash": "0x7D9EFB7AD6B19754",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1E62710",
+      "candidates": [
+        {
+          "offset": "0x1E62710",
+          "file_offset": "0x1E66710",
+          "anchor_offset": "0x1E4B607",
+          "anchor_file_offset": "0x1E4F607",
+          "hash": "0x7D9EFB7AD6B19754",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_PLACE_ENTITY_ON_GROUND_PROPERLY",
+      "name": "PLACE_ENTITY_ON_GROUND_PROPERLY",
+      "hash": "0x9587913B9E772D29",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1E5D740",
+      "candidates": [
+        {
+          "offset": "0x1E5D740",
+          "file_offset": "0x1E61740",
+          "anchor_offset": "0x1E40D47",
+          "anchor_file_offset": "0x1E44D47",
+          "hash": "0x9587913B9E772D29",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_ENTITY_SPEED",
+      "name": "GET_ENTITY_SPEED",
+      "hash": "0xFB6BA510A533DF81",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1E5D0D0",
+      "candidates": [
+        {
+          "offset": "0x1E5D0D0",
+          "file_offset": "0x1E610D0",
+          "anchor_offset": "0x1E3F757",
+          "anchor_file_offset": "0x1E43757",
+          "hash": "0xFB6BA510A533DF81",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_ENTITY_MODEL",
+      "name": "GET_ENTITY_MODEL",
+      "hash": "0xDA76A9F39210D365",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1E5C2F0",
+      "candidates": [
+        {
+          "offset": "0x1E5C2F0",
+          "file_offset": "0x1E602F0",
+          "anchor_offset": "0x1E3E4C7",
+          "anchor_file_offset": "0x1E424C7",
+          "hash": "0xDA76A9F39210D365",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PLAYER_MODEL",
+      "name": "SET_PLAYER_MODEL",
+      "hash": "0xED40380076A31506",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x21B9360",
+      "candidates": [
+        {
+          "offset": "0x21B9360",
+          "file_offset": "0x21BD360",
+          "anchor_offset": "0x218B1B7",
+          "anchor_file_offset": "0x218F1B7",
+          "hash": "0xED40380076A31506",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_REQUEST_MODEL",
+      "name": "REQUEST_MODEL",
+      "hash": "0xFA28FE3A6246FC30",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x22310B0",
+      "candidates": [
+        {
+          "offset": "0x22310B0",
+          "file_offset": "0x22350B0",
+          "anchor_offset": "0x2223997",
+          "anchor_file_offset": "0x2227997",
+          "hash": "0xFA28FE3A6246FC30",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_HAS_MODEL_LOADED",
+      "name": "HAS_MODEL_LOADED",
+      "hash": "0x1283B8B89DD5D1B6",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x22310D0",
+      "candidates": [
+        {
+          "offset": "0x22310D0",
+          "file_offset": "0x22350D0",
+          "anchor_offset": "0x2223B47",
+          "anchor_file_offset": "0x2227B47",
+          "hash": "0x1283B8B89DD5D1B6",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_MODEL_AS_NO_LONGER_NEEDED",
+      "name": "SET_MODEL_AS_NO_LONGER_NEEDED",
+      "hash": "0x4AD96EF928BD4F9A",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2231100",
+      "candidates": [
+        {
+          "offset": "0x2231100",
+          "file_offset": "0x2235100",
+          "anchor_offset": "0x2223CF7",
+          "anchor_file_offset": "0x2227CF7",
+          "hash": "0x4AD96EF928BD4F9A",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_DELETE_ENTITY",
+      "name": "DELETE_ENTITY",
+      "hash": "0x4CD38C78BD19A497",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1E62620",
+      "candidates": [
+        {
+          "offset": "0x1E62620",
+          "file_offset": "0x1E66620",
+          "anchor_offset": "0x1E4AF47",
+          "anchor_file_offset": "0x1E4EF47",
+          "hash": "0x4CD38C78BD19A497",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_ENTITY_AS_NO_LONGER_NEEDED",
+      "name": "SET_ENTITY_AS_NO_LONGER_NEEDED",
+      "hash": "0x4971D2F8162B9674",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1E62840",
+      "candidates": [
+        {
+          "offset": "0x1E62840",
+          "file_offset": "0x1E66840",
+          "anchor_offset": "0x1E4BB17",
+          "anchor_file_offset": "0x1E4FB17",
+          "hash": "0x4971D2F8162B9674",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_AS_NO_LONGER_NEEDED",
+      "name": "SET_PED_AS_NO_LONGER_NEEDED",
+      "hash": "0x2595DD4236549CE3",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1E628F0",
+      "candidates": [
+        {
+          "offset": "0x1E628F0",
+          "file_offset": "0x1E668F0",
+          "anchor_offset": "0x1E4BCC7",
+          "anchor_file_offset": "0x1E4FCC7",
+          "hash": "0x2595DD4236549CE3",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_VEHICLE_AS_NO_LONGER_NEEDED",
+      "name": "SET_VEHICLE_AS_NO_LONGER_NEEDED",
+      "hash": "0x629BFA74418D6239",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1E629A0",
+      "candidates": [
+        {
+          "offset": "0x1E629A0",
+          "file_offset": "0x1E669A0",
+          "anchor_offset": "0x1E4BE77",
+          "anchor_file_offset": "0x1E4FE77",
+          "hash": "0x629BFA74418D6239",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_APPLY_FORCE_TO_ENTITY",
+      "name": "APPLY_FORCE_TO_ENTITY",
+      "hash": "0xF15E8F5D333F09C4",
+      "fallback_offset": "0x1E620B0",
+      "status": "resolved",
+      "offset": "0x1E620B0",
+      "candidates": [
+        {
+          "offset": "0x1E620B0",
+          "file_offset": "0x1E660B0",
+          "anchor_offset": "0x1E4A377",
+          "anchor_file_offset": "0x1E4E377",
+          "hash": "0xF15E8F5D333F09C4",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_ADD_OWNED_EXPLOSION",
+      "name": "ADD_OWNED_EXPLOSION",
+      "hash": "0xD84A917A64D4D016",
+      "fallback_offset": "0x1E78F20",
+      "status": "resolved",
+      "offset": "0x1E78F20",
+      "candidates": [
+        {
+          "offset": "0x1E78F20",
+          "file_offset": "0x1E7CF20",
+          "anchor_offset": "0x1E760C7",
+          "anchor_file_offset": "0x1E7A0C7",
+          "hash": "0xD84A917A64D4D016",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_ADD_EXPLOSION",
+      "name": "ADD_EXPLOSION",
+      "hash": "0x7D6F58F69DA92530",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1E78EF0",
+      "candidates": [
+        {
+          "offset": "0x1E78EF0",
+          "file_offset": "0x1E7CEF0",
+          "anchor_offset": "0x1E75F17",
+          "anchor_file_offset": "0x1E79F17",
+          "hash": "0x7D6F58F69DA92530",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_FORCE_LIGHTNING_FLASH_AT_COORDS",
+      "name": "_FORCE_LIGHTNING_FLASH_AT_COORDS",
+      "hash": "0x67943537D179597C",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1F7F840",
+      "candidates": [
+        {
+          "offset": "0x1F7F840",
+          "file_offset": "0x1F83840",
+          "anchor_offset": "0x1F62FD7",
+          "anchor_file_offset": "0x1F66FD7",
+          "hash": "0x67943537D179597C",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_DRAW_RECT",
+      "name": "DRAW_RECT",
+      "hash": "0x405224591DF02025",
+      "fallback_offset": "0x1EBBD40",
+      "status": "resolved",
+      "offset": "0x1EBBD40",
+      "candidates": [
+        {
+          "offset": "0x1EBBD40",
+          "file_offset": "0x1EBFD40",
+          "anchor_offset": "0x1E9F637",
+          "anchor_file_offset": "0x1EA3637",
+          "hash": "0x405224591DF02025",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_VAR_STRING",
+      "name": "VAR_STRING",
+      "hash": "0xFA925AC00EB830B9",
+      "fallback_offset": "0x1F5C2D0",
+      "status": "resolved",
+      "offset": "0x1F5C2D0",
+      "candidates": [
+        {
+          "offset": "0x1F5C2D0",
+          "file_offset": "0x1F602D0",
+          "anchor_offset": "0x1F6D27F",
+          "anchor_file_offset": "0x1F7127F",
+          "hash": "0xFA925AC00EB830B9",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_BG_DISPLAY_TEXT",
+      "name": "_BG_DISPLAY_TEXT",
+      "hash": "0x16794E044C9EFB58",
+      "fallback_offset": "0x2313AA0",
+      "status": "resolved",
+      "offset": "0x2313AA0",
+      "candidates": [
+        {
+          "offset": "0x1ED0FC0",
+          "file_offset": "0x1ED4FC0",
+          "anchor_offset": "0x1EC8377",
+          "anchor_file_offset": "0x1ECC377",
+          "hash": "0xD79334A4BB99BAD1",
+          "anchor_kind": "alias"
+        },
+        {
+          "offset": "0x2313AA0",
+          "file_offset": "0x2317AA0",
+          "anchor_offset": "0x2313667",
+          "anchor_file_offset": "0x2317667",
+          "hash": "0x16794E044C9EFB58",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_PLAY_SOUND_FRONTEND",
+      "name": "PLAY_SOUND_FRONTEND",
+      "hash": "0x67C540AA08E4A6F5",
+      "fallback_offset": "0x1D860A0",
+      "status": "resolved",
+      "offset": "0x1D860A0",
+      "candidates": [
+        {
+          "offset": "0x1D860A0",
+          "file_offset": "0x1D8A0A0",
+          "anchor_offset": "0x1D6F007",
+          "anchor_file_offset": "0x1D73007",
+          "hash": "0x67C540AA08E4A6F5",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_IS_CONTROL_PRESSED",
+      "name": "IS_CONTROL_PRESSED",
+      "hash": "0xF3A21BCD95725A4A",
+      "fallback_offset": "0x2040610",
+      "status": "resolved",
+      "offset": "0x2040610",
+      "candidates": [
+        {
+          "offset": "0x2040610",
+          "file_offset": "0x2044610",
+          "anchor_offset": "0x203C027",
+          "anchor_file_offset": "0x2040027",
+          "hash": "0xF3A21BCD95725A4A",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_IS_DISABLED_CONTROL_PRESSED",
+      "name": "IS_DISABLED_CONTROL_PRESSED",
+      "hash": "0xE2587F8CBBD87B1D",
+      "fallback_offset": "0x2040A20",
+      "status": "resolved",
+      "offset": "0x2040A20",
+      "candidates": [
+        {
+          "offset": "0x2040A20",
+          "file_offset": "0x2044A20",
+          "anchor_offset": "0x203CDA7",
+          "anchor_file_offset": "0x2040DA7",
+          "hash": "0xE2587F8CBBD87B1D",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_IS_DISABLED_CONTROL_JUST_PRESSED",
+      "name": "IS_DISABLED_CONTROL_JUST_PRESSED",
+      "hash": "0x91AEF906BCA88877",
+      "fallback_offset": "0x2040A50",
+      "status": "resolved",
+      "offset": "0x2040A50",
+      "candidates": [
+        {
+          "offset": "0x2040A50",
+          "file_offset": "0x2044A50",
+          "anchor_offset": "0x203CF57",
+          "anchor_file_offset": "0x2040F57",
+          "hash": "0x91AEF906BCA88877",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_CONTROL_VALUE",
+      "name": "GET_CONTROL_VALUE",
+      "hash": "0xD95E79E8686D2C27",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x20406D0",
+      "candidates": [
+        {
+          "offset": "0x20406D0",
+          "file_offset": "0x20446D0",
+          "anchor_offset": "0x203C6E7",
+          "anchor_file_offset": "0x20406E7",
+          "hash": "0xD95E79E8686D2C27",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_DISABLED_CONTROL_NORMAL",
+      "name": "GET_DISABLED_CONTROL_NORMAL",
+      "hash": "0x11E65974A982637C",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2040AB0",
+      "candidates": [
+        {
+          "offset": "0x2040AB0",
+          "file_offset": "0x2044AB0",
+          "anchor_offset": "0x203D2B7",
+          "anchor_file_offset": "0x20412B7",
+          "hash": "0x11E65974A982637C",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_INPUT_EXCLUSIVE",
+      "name": "SET_INPUT_EXCLUSIVE",
+      "hash": "0xEDE476E5EE29EDB1",
+      "fallback_offset": "0x20416B0",
+      "status": "resolved",
+      "offset": "0x20416B0",
+      "candidates": [
+        {
+          "offset": "0x20416B0",
+          "file_offset": "0x20456B0",
+          "anchor_offset": "0x203EF67",
+          "anchor_file_offset": "0x2042F67",
+          "hash": "0xEDE476E5EE29EDB1",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_DISABLE_CONTROL_ACTION",
+      "name": "DISABLE_CONTROL_ACTION",
+      "hash": "0xFE99B66D079CF6BC",
+      "fallback_offset": "0x20418A0",
+      "status": "resolved",
+      "offset": "0x20418A0",
+      "candidates": [
+        {
+          "offset": "0x20418A0",
+          "file_offset": "0x20458A0",
+          "anchor_offset": "0x203F117",
+          "anchor_file_offset": "0x2043117",
+          "hash": "0xFE99B66D079CF6BC",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PLAYER_CONTROL",
+      "name": "SET_PLAYER_CONTROL",
+      "hash": "0x4D51E59243281D80",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x21B97C0",
+      "candidates": [
+        {
+          "offset": "0x21B97C0",
+          "file_offset": "0x21BD7C0",
+          "anchor_offset": "0x218C5F7",
+          "anchor_file_offset": "0x21905F7",
+          "hash": "0x4D51E59243281D80",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_START_SHAPE_TEST_LOS_PROBE",
+      "name": "START_SHAPE_TEST_LOS_PROBE",
+      "hash": "0x7EE9F5D83DD4F90E",
+      "fallback_offset": "0x2201190",
+      "status": "resolved",
+      "offset": "0x2201190",
+      "candidates": [
+        {
+          "offset": "0x2201190",
+          "file_offset": "0x2205190",
+          "anchor_offset": "0x22003E7",
+          "anchor_file_offset": "0x22043E7",
+          "hash": "0x7EE9F5D83DD4F90E",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_SHAPE_TEST_RESULT",
+      "name": "GET_SHAPE_TEST_RESULT",
+      "hash": "0xEDE8AC7C5108FB1D",
+      "fallback_offset": "0x2201420",
+      "status": "resolved",
+      "offset": "0x2201420",
+      "candidates": [
+        {
+          "offset": "0x2201420",
+          "file_offset": "0x2205420",
+          "anchor_offset": "0x2200FB7",
+          "anchor_file_offset": "0x2204FB7",
+          "hash": "0xEDE8AC7C5108FB1D",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_GAMEPLAY_CAM_COORD",
+      "name": "GET_GAMEPLAY_CAM_COORD",
+      "hash": "0x595320200B98596E",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1DC0600",
+      "candidates": [
+        {
+          "offset": "0x1DC0600",
+          "file_offset": "0x1DC4600",
+          "anchor_offset": "0x1DA98D7",
+          "anchor_file_offset": "0x1DAD8D7",
+          "hash": "0x595320200B98596E",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_GAMEPLAY_CAM_ROT",
+      "name": "GET_GAMEPLAY_CAM_ROT",
+      "hash": "0x252D2B5582957A6",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1DC0630",
+      "candidates": [
+        {
+          "offset": "0x1DC0630",
+          "file_offset": "0x1DC4630",
+          "anchor_offset": "0x1DA9A87",
+          "anchor_file_offset": "0x1DADA87",
+          "hash": "0x252D2B5582957A6",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_GAMEPLAY_CAM_RELATIVE_HEADING",
+      "name": "GET_GAMEPLAY_CAM_RELATIVE_HEADING",
+      "hash": "0xC4ABF536048998AA",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1DC06E0",
+      "candidates": [
+        {
+          "offset": "0x1DC06E0",
+          "file_offset": "0x1DC46E0",
+          "anchor_offset": "0x1DA9F97",
+          "anchor_file_offset": "0x1DADF97",
+          "hash": "0xC4ABF536048998AA",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_GAMEPLAY_CAM_RELATIVE_PITCH",
+      "name": "GET_GAMEPLAY_CAM_RELATIVE_PITCH",
+      "hash": "0x99AADEBBA803F827",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1DC0850",
+      "candidates": [
+        {
+          "offset": "0x1DC0850",
+          "file_offset": "0x1DC4850",
+          "anchor_offset": "0x1DAA2F7",
+          "anchor_file_offset": "0x1DAE2F7",
+          "hash": "0x99AADEBBA803F827",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_NETWORK_IS_SESSION_STARTED",
+      "name": "NETWORK_IS_SESSION_STARTED",
+      "hash": "0x9DE624D2FC4B603F",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2005180",
+      "candidates": [
+        {
+          "offset": "0x2004FF0",
+          "file_offset": "0x2008FF0",
+          "anchor_offset": "0x1FC9B17",
+          "anchor_file_offset": "0x1FCDB17",
+          "hash": "0xD83C2B94E7508980",
+          "anchor_kind": "alias"
+        },
+        {
+          "offset": "0x2005180",
+          "file_offset": "0x2009180",
+          "anchor_offset": "0x1FCA027",
+          "anchor_file_offset": "0x1FCE027",
+          "hash": "0x9DE624D2FC4B603F",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_NETWORK_IS_IN_SESSION",
+      "name": "NETWORK_IS_IN_SESSION",
+      "hash": "0xCA97246103B63917",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2005100",
+      "candidates": [
+        {
+          "offset": "0x2005100",
+          "file_offset": "0x2009100",
+          "anchor_offset": "0x1FC9CC7",
+          "anchor_file_offset": "0x1FCDCC7",
+          "hash": "0xCA97246103B63917",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_NETWORK_IS_SESSION_ACTIVE",
+      "name": "NETWORK_IS_SESSION_ACTIVE",
+      "hash": "0xD83C2B94E7508980",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2004FF0",
+      "candidates": [
+        {
+          "offset": "0x2004FF0",
+          "file_offset": "0x2008FF0",
+          "anchor_offset": "0x1FC9B17",
+          "anchor_file_offset": "0x1FCDB17",
+          "hash": "0xD83C2B94E7508980",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PLAYER_INVINCIBLE",
+      "name": "SET_PLAYER_INVINCIBLE",
+      "hash": "0xFEBEEBC9CBDF4B12",
+      "fallback_offset": "0x21BE1C0",
+      "status": "resolved",
+      "offset": "0x21BE1C0",
+      "candidates": [
+        {
+          "offset": "0x21BE1C0",
+          "file_offset": "0x21C21C0",
+          "anchor_offset": "0x21982F7",
+          "anchor_file_offset": "0x219C2F7",
+          "hash": "0xFEBEEBC9CBDF4B12",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_ATTRIBUTE_BASE_RANK",
+      "name": "SET_ATTRIBUTE_BASE_RANK",
+      "hash": "0x5DA12E025D47D4E5",
+      "fallback_offset": "0x1D5D980",
+      "status": "resolved",
+      "offset": "0x1D5D980",
+      "candidates": [
+        {
+          "offset": "0x1D5D980",
+          "file_offset": "0x1D61980",
+          "anchor_offset": "0x1D5A817",
+          "anchor_file_offset": "0x1D5E817",
+          "hash": "0x5DA12E025D47D4E5",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_ATTRIBUTE_CORE_VALUE",
+      "name": "_SET_ATTRIBUTE_CORE_VALUE",
+      "hash": "0xC6258F41D86676E0",
+      "fallback_offset": "0x1D5E630",
+      "status": "resolved",
+      "offset": "0x1D5E630",
+      "candidates": [
+        {
+          "offset": "0x1D5E630",
+          "file_offset": "0x1D62630",
+          "anchor_offset": "0x1D5BC57",
+          "anchor_file_offset": "0x1D5FC57",
+          "hash": "0xC6258F41D86676E0",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_ATTRIBUTE_CORE_VALUE",
+      "name": "_GET_ATTRIBUTE_CORE_VALUE",
+      "hash": "0x36731AC041289BB1",
+      "fallback_offset": "0x1D5E700",
+      "status": "resolved",
+      "offset": "0x1D5E700",
+      "candidates": [
+        {
+          "offset": "0x1D5E700",
+          "file_offset": "0x1D62700",
+          "anchor_offset": "0x1D5BE07",
+          "anchor_file_offset": "0x1D5FE07",
+          "hash": "0x36731AC041289BB1",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_RESET_FLAG",
+      "name": "SET_PED_RESET_FLAG",
+      "hash": "0xC1E8A365BF3B29F2",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2131FB0",
+      "candidates": [
+        {
+          "offset": "0x2131FB0",
+          "file_offset": "0x2135FB0",
+          "anchor_offset": "0x20D28A7",
+          "anchor_file_offset": "0x20D68A7",
+          "hash": "0xC1E8A365BF3B29F2",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_RESTORE_PLAYER_STAMINA",
+      "name": "RESTORE_PLAYER_STAMINA",
+      "hash": "0xC41F4B6E23FE6A4A",
+      "fallback_offset": "0x21BBFD0",
+      "status": "resolved",
+      "offset": "0x21BBFD0",
+      "candidates": [
+        {
+          "offset": "0x21BBFD0",
+          "file_offset": "0x21BFFD0",
+          "anchor_offset": "0x2191F67",
+          "anchor_file_offset": "0x2195F67",
+          "hash": "0xC41F4B6E23FE6A4A",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SPECIAL_ABILITY_RESTORE_BY_AMOUNT",
+      "name": "_SPECIAL_ABILITY_RESTORE_BY_AMOUNT",
+      "hash": "0x51345AE20F22C261",
+      "fallback_offset": "0x21BFC50",
+      "status": "resolved",
+      "offset": "0x21BFC50",
+      "candidates": [
+        {
+          "offset": "0x21BFC50",
+          "file_offset": "0x21C3C50",
+          "anchor_offset": "0x219BC57",
+          "anchor_file_offset": "0x219FC57",
+          "hash": "0x51345AE20F22C261",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SPECIAL_ABILITY_RESTORE_OUTER_RING",
+      "name": "_SPECIAL_ABILITY_RESTORE_OUTER_RING",
+      "hash": "0x2498035289B5688F",
+      "fallback_offset": "0x21BFF10",
+      "status": "resolved",
+      "offset": "0x21BFF10",
+      "candidates": [
+        {
+          "offset": "0x21BFF10",
+          "file_offset": "0x21C3F10",
+          "anchor_offset": "0x219BFB7",
+          "anchor_file_offset": "0x219FFB7",
+          "hash": "0x2498035289B5688F",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_MODIFY_INFINITE_TRAIL_VISION",
+      "name": "_MODIFY_INFINITE_TRAIL_VISION",
+      "hash": "0x28A13BF6B05C3D83",
+      "fallback_offset": "0x21BFA20",
+      "status": "resolved",
+      "offset": "0x21BFA20",
+      "candidates": [
+        {
+          "offset": "0x21BFA20",
+          "file_offset": "0x21C3A20",
+          "anchor_offset": "0x219B8F7",
+          "anchor_file_offset": "0x219F8F7",
+          "hash": "0x28A13BF6B05C3D83",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_SUPER_JUMP_THIS_FRAME",
+      "name": "SET_SUPER_JUMP_THIS_FRAME",
+      "hash": "0xB3E9BE963F10C445",
+      "fallback_offset": "0x1F83E30",
+      "status": "resolved",
+      "offset": "0x1F83E30",
+      "candidates": [
+        {
+          "offset": "0x1F83E30",
+          "file_offset": "0x1F87E30",
+          "anchor_offset": "0x1F72A37",
+          "anchor_file_offset": "0x1F76A37",
+          "hash": "0xB3E9BE963F10C445",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_SWIM_MULTIPLIER_FOR_PLAYER",
+      "name": "SET_SWIM_MULTIPLIER_FOR_PLAYER",
+      "hash": "0xBFCEABDE34DA5085",
+      "fallback_offset": "0x21BF1D0",
+      "status": "resolved",
+      "offset": "0x21BF1D0",
+      "candidates": [
+        {
+          "offset": "0x21BF1D0",
+          "file_offset": "0x21C31D0",
+          "anchor_offset": "0x219A307",
+          "anchor_file_offset": "0x219E307",
+          "hash": "0xBFCEABDE34DA5085",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_MOVE_RATE_OVERRIDE",
+      "name": "SET_PED_MOVE_RATE_OVERRIDE",
+      "hash": "0x85BF80FA50A39D1",
+      "fallback_offset": "0x213BBE0",
+      "status": "resolved",
+      "offset": "0x213BBE0",
+      "candidates": [
+        {
+          "offset": "0x213BBE0",
+          "file_offset": "0x213FBE0",
+          "anchor_offset": "0x20E1697",
+          "anchor_file_offset": "0x20E5697",
+          "hash": "0x85BF80FA50A39D1",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_CAN_RAGDOLL",
+      "name": "SET_PED_CAN_RAGDOLL",
+      "hash": "0xB128377056A54E2A",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2129680",
+      "candidates": [
+        {
+          "offset": "0x2129680",
+          "file_offset": "0x212D680",
+          "anchor_offset": "0x20C69F7",
+          "anchor_file_offset": "0x20CA9F7",
+          "hash": "0xB128377056A54E2A",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_IS_PED_ON_MOUNT",
+      "name": "IS_PED_ON_MOUNT",
+      "hash": "0x460BC76A0E10655E",
+      "fallback_offset": "0x2114860",
+      "status": "resolved",
+      "offset": "0x2114860",
+      "candidates": [
+        {
+          "offset": "0x2114860",
+          "file_offset": "0x2118860",
+          "anchor_offset": "0x20A2067",
+          "anchor_file_offset": "0x20A6067",
+          "hash": "0x460BC76A0E10655E",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_IS_PED_FULLY_ON_MOUNT",
+      "name": "IS_PED_FULLY_ON_MOUNT",
+      "hash": "0x95CBC65780DE7EB1",
+      "fallback_offset": "0x2114960",
+      "status": "resolved",
+      "offset": "0x2114960",
+      "candidates": [
+        {
+          "offset": "0x2114960",
+          "file_offset": "0x2118960",
+          "anchor_offset": "0x20A2217",
+          "anchor_file_offset": "0x20A6217",
+          "hash": "0x95CBC65780DE7EB1",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_MOUNT",
+      "name": "GET_MOUNT",
+      "hash": "0xE7E11B8DCBED1058",
+      "fallback_offset": "0x2114A20",
+      "status": "resolved",
+      "offset": "0x2114A20",
+      "candidates": [
+        {
+          "offset": "0x2114A20",
+          "file_offset": "0x2118A20",
+          "anchor_offset": "0x20A23C7",
+          "anchor_file_offset": "0x20A63C7",
+          "hash": "0xE7E11B8DCBED1058",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_CAN_BE_KNOCKED_OFF_VEHICLE",
+      "name": "SET_PED_CAN_BE_KNOCKED_OFF_VEHICLE",
+      "hash": "0x7A6535691B477C48",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2125660",
+      "candidates": [
+        {
+          "offset": "0x2125660",
+          "file_offset": "0x2129660",
+          "anchor_offset": "0x20BFA97",
+          "anchor_file_offset": "0x20C3A97",
+          "hash": "0x7A6535691B477C48",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_CAN_BE_TARGETTED",
+      "name": "SET_PED_CAN_BE_TARGETTED",
+      "hash": "0x63F58F7C80513AAD",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x21195C0",
+      "candidates": [
+        {
+          "offset": "0x21195C0",
+          "file_offset": "0x211D5C0",
+          "anchor_offset": "0x20AA767",
+          "anchor_file_offset": "0x20AE767",
+          "hash": "0x63F58F7C80513AAD",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PLAYER_WANTED_LEVEL",
+      "name": "SET_PLAYER_WANTED_LEVEL",
+      "hash": "0x384D4765395E006C",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x21B9670",
+      "candidates": [
+        {
+          "offset": "0x21B9670",
+          "file_offset": "0x21BD670",
+          "anchor_offset": "0x218BF37",
+          "anchor_file_offset": "0x218FF37",
+          "hash": "0x384D4765395E006C",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_CLEAR_PLAYER_WANTED_LEVEL",
+      "name": "CLEAR_PLAYER_WANTED_LEVEL",
+      "hash": "0x4E4B996C928C7AA6",
+      "fallback_offset": "0x21B9740",
+      "status": "resolved",
+      "offset": "0x21B9740",
+      "candidates": [
+        {
+          "offset": "0x21B9740",
+          "file_offset": "0x21BD740",
+          "anchor_offset": "0x218C297",
+          "anchor_file_offset": "0x2190297",
+          "hash": "0x4E4B996C928C7AA6",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_MAX_WANTED_LEVEL",
+      "name": "SET_MAX_WANTED_LEVEL",
+      "hash": "0x28A4BD2CEE236E19",
+      "fallback_offset": "0x21B98C0",
+      "status": "resolved",
+      "offset": "0x21B98C0",
+      "candidates": [
+        {
+          "offset": "0x21B98C0",
+          "file_offset": "0x21BD8C0",
+          "anchor_offset": "0x218C957",
+          "anchor_file_offset": "0x2190957",
+          "hash": "0x28A4BD2CEE236E19",
+          "anchor_kind": "primary"
+        },
+        {
+          "offset": "0x21B9990",
+          "file_offset": "0x21BD990",
+          "anchor_offset": "0x218CB07",
+          "anchor_file_offset": "0x2190B07",
+          "hash": "0xEA6DE0CD15AECBE2",
+          "anchor_kind": "alias"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_WANTED_SCORE",
+      "name": "SET_WANTED_SCORE",
+      "hash": "0xA80FF73F772ACF6A",
+      "fallback_offset": "0x1F2DD80",
+      "status": "resolved",
+      "offset": "0x1F2DD80",
+      "candidates": [
+        {
+          "offset": "0x1F2DD80",
+          "file_offset": "0x1F31D80",
+          "anchor_offset": "0x1F202B7",
+          "anchor_file_offset": "0x1F242B7",
+          "hash": "0xA80FF73F772ACF6A",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_CLEAR_WANTED_SCORE",
+      "name": "CLEAR_WANTED_SCORE",
+      "hash": "0x62B4A4A3396351D",
+      "fallback_offset": "0x1F2DEC0",
+      "status": "resolved",
+      "offset": "0x1F2DEC0",
+      "candidates": [
+        {
+          "offset": "0x1F2DEC0",
+          "file_offset": "0x1F31EC0",
+          "anchor_offset": "0x1F20467",
+          "anchor_file_offset": "0x1F24467",
+          "hash": "0x62B4A4A3396351D",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_DISABLE_PLAYER_WANTED_LEVEL",
+      "name": "_SET_DISABLE_PLAYER_WANTED_LEVEL",
+      "hash": "0x8674D138391FFB1B",
+      "fallback_offset": "0x21BA730",
+      "status": "resolved",
+      "offset": "0x21BA730",
+      "candidates": [
+        {
+          "offset": "0x21BA730",
+          "file_offset": "0x21BE730",
+          "anchor_offset": "0x218E7B7",
+          "anchor_file_offset": "0x21927B7",
+          "hash": "0x8674D138391FFB1B",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_LAW_DISABLED",
+      "name": "_SET_LAW_DISABLED",
+      "hash": "0x8DE82BC774F3B862",
+      "fallback_offset": "0x1F2E220",
+      "status": "resolved",
+      "offset": "0x1F2E220",
+      "candidates": [
+        {
+          "offset": "0x1F2E220",
+          "file_offset": "0x1F32220",
+          "anchor_offset": "0x1F21037",
+          "anchor_file_offset": "0x1F25037",
+          "hash": "0x8DE82BC774F3B862",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_CLEAR_PLAYER_PAST_CRIMES",
+      "name": "CLEAR_PLAYER_PAST_CRIMES",
+      "hash": "0xBCC6DC59E32A2BDC",
+      "fallback_offset": "0x1F30D00",
+      "status": "resolved",
+      "offset": "0x1F30D00",
+      "candidates": [
+        {
+          "offset": "0x1F30D00",
+          "file_offset": "0x1F34D00",
+          "anchor_offset": "0x1F29737",
+          "anchor_file_offset": "0x1F2D737",
+          "hash": "0xBCC6DC59E32A2BDC",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_EVERYONE_IGNORE_PLAYER",
+      "name": "SET_EVERYONE_IGNORE_PLAYER",
+      "hash": "0x34630A768925B852",
+      "fallback_offset": "0x21B9BE0",
+      "status": "resolved",
+      "offset": "0x21B9BE0",
+      "candidates": [
+        {
+          "offset": "0x21B9BE0",
+          "file_offset": "0x21BDBE0",
+          "anchor_offset": "0x218D017",
+          "anchor_file_offset": "0x2191017",
+          "hash": "0x34630A768925B852",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_TIME_SCALE",
+      "name": "SET_TIME_SCALE",
+      "hash": "0x9682AF6050854856",
+      "fallback_offset": "0x1F7E6D0",
+      "status": "resolved",
+      "offset": "0x1F7E6D0",
+      "candidates": [
+        {
+          "offset": "0x1F7E6D0",
+          "file_offset": "0x1F826D0",
+          "anchor_offset": "0x1F5D4B7",
+          "anchor_file_offset": "0x1F614B7",
+          "hash": "0x9682AF6050854856",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_DAMAGE_CLEANLINESS",
+      "name": "_SET_PED_DAMAGE_CLEANLINESS",
+      "hash": "0x7528720101A807A5",
+      "fallback_offset": "0x2117570",
+      "status": "resolved",
+      "offset": "0x2117570",
+      "candidates": [
+        {
+          "offset": "0x2117570",
+          "file_offset": "0x211B570",
+          "anchor_offset": "0x20A6E07",
+          "anchor_file_offset": "0x20AAE07",
+          "hash": "0x7528720101A807A5",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_CLEAR_PED_BLOOD_DAMAGE",
+      "name": "CLEAR_PED_BLOOD_DAMAGE",
+      "hash": "0x8FE22675A5A45817",
+      "fallback_offset": "0x212C970",
+      "status": "resolved",
+      "offset": "0x212C970",
+      "candidates": [
+        {
+          "offset": "0x212C970",
+          "file_offset": "0x2130970",
+          "anchor_offset": "0x20CAD77",
+          "anchor_file_offset": "0x20CED77",
+          "hash": "0x8FE22675A5A45817",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_CLEAR_PED_BLOOD_DAMAGE_BY_ZONE",
+      "name": "CLEAR_PED_BLOOD_DAMAGE_BY_ZONE",
+      "hash": "0x56E3B78C5408D9F4",
+      "fallback_offset": "0x212CA00",
+      "status": "resolved",
+      "offset": "0x212CA00",
+      "candidates": [
+        {
+          "offset": "0x212CA00",
+          "file_offset": "0x2130A00",
+          "anchor_offset": "0x20CAF27",
+          "anchor_file_offset": "0x20CEF27",
+          "hash": "0x56E3B78C5408D9F4",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_CLEAR_PED_BLOOD_DAMAGE_FACIAL",
+      "name": "_CLEAR_PED_BLOOD_DAMAGE_FACIAL",
+      "hash": "0x7F5D88333EE8A86F",
+      "fallback_offset": "0x212CD10",
+      "status": "resolved",
+      "offset": "0x212CD10",
+      "candidates": [
+        {
+          "offset": "0x212CD10",
+          "file_offset": "0x2130D10",
+          "anchor_offset": "0x20CB287",
+          "anchor_file_offset": "0x20CF287",
+          "hash": "0x7F5D88333EE8A86F",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_CLEAR_PED_WETNESS",
+      "name": "CLEAR_PED_WETNESS",
+      "hash": "0x9C720776DAA43E7E",
+      "fallback_offset": "0x212D3B0",
+      "status": "resolved",
+      "offset": "0x212D3B0",
+      "candidates": [
+        {
+          "offset": "0x212D3B0",
+          "file_offset": "0x21313B0",
+          "anchor_offset": "0x20CBCA7",
+          "anchor_file_offset": "0x20CFCA7",
+          "hash": "0x9C720776DAA43E7E",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_CLEAR_PED_ENV_DIRT",
+      "name": "CLEAR_PED_ENV_DIRT",
+      "hash": "0x6585D955A68452A5",
+      "fallback_offset": "0x212DBA0",
+      "status": "resolved",
+      "offset": "0x212DBA0",
+      "candidates": [
+        {
+          "offset": "0x212DBA0",
+          "file_offset": "0x2131BA0",
+          "anchor_offset": "0x20CC6C7",
+          "anchor_file_offset": "0x20D06C7",
+          "hash": "0x6585D955A68452A5",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_CLEAR_PED_DAMAGE_DECAL_BY_ZONE",
+      "name": "CLEAR_PED_DAMAGE_DECAL_BY_ZONE",
+      "hash": "0x523C79AEEFCC4A2A",
+      "fallback_offset": "0x212CB40",
+      "status": "resolved",
+      "offset": "0x212CB40",
+      "candidates": [
+        {
+          "offset": "0x212CB40",
+          "file_offset": "0x2130B40",
+          "anchor_offset": "0x20CB0D7",
+          "anchor_file_offset": "0x20CF0D7",
+          "hash": "0x523C79AEEFCC4A2A",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_DIRT_CLEANED",
+      "name": "_SET_PED_DIRT_CLEANED",
+      "hash": "0xE3144B932DFDFF65",
+      "fallback_offset": "0x2139EF0",
+      "status": "resolved",
+      "offset": "0x2139EF0",
+      "candidates": [
+        {
+          "offset": "0x2139EF0",
+          "file_offset": "0x213DEF0",
+          "anchor_offset": "0x20DE907",
+          "anchor_file_offset": "0x20E2907",
+          "hash": "0xE3144B932DFDFF65",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_APPLY_DAMAGE_TO_PED",
+      "name": "APPLY_DAMAGE_TO_PED",
+      "hash": "0x697157CED63F18D4",
+      "fallback_offset": "0x2122E70",
+      "status": "resolved",
+      "offset": "0x2122E70",
+      "candidates": [
+        {
+          "offset": "0x2122E70",
+          "file_offset": "0x2126E70",
+          "anchor_offset": "0x20BBC27",
+          "anchor_file_offset": "0x20BFC27",
+          "hash": "0x697157CED63F18D4",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_IS_PED_DEAD_OR_DYING",
+      "name": "IS_PED_DEAD_OR_DYING",
+      "hash": "0x3317DEDB88C95038",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2111030",
+      "candidates": [
+        {
+          "offset": "0x2111030",
+          "file_offset": "0x2115030",
+          "anchor_offset": "0x209B617",
+          "anchor_file_offset": "0x209F617",
+          "hash": "0x3317DEDB88C95038",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_RESURRECT_PED",
+      "name": "RESURRECT_PED",
+      "hash": "0x71BC8E838B9C6035",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x212AF90",
+      "candidates": [
+        {
+          "offset": "0x212AF90",
+          "file_offset": "0x212EF90",
+          "anchor_offset": "0x20C8BB7",
+          "anchor_file_offset": "0x20CCBB7",
+          "hash": "0x71BC8E838B9C6035",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_AS_GROUP_MEMBER",
+      "name": "SET_PED_AS_GROUP_MEMBER",
+      "hash": "0x9F3480FE65DB31B5",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x211BF90",
+      "candidates": [
+        {
+          "offset": "0x211BF90",
+          "file_offset": "0x211FF90",
+          "anchor_offset": "0x20AEE47",
+          "anchor_file_offset": "0x20B2E47",
+          "hash": "0x9F3480FE65DB31B5",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_AS_GROUP_LEADER",
+      "name": "SET_PED_AS_GROUP_LEADER",
+      "hash": "0x2A7819605465FBCE",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x211BE20",
+      "candidates": [
+        {
+          "offset": "0x211BE20",
+          "file_offset": "0x211FE20",
+          "anchor_offset": "0x20AEC97",
+          "anchor_file_offset": "0x20B2C97",
+          "hash": "0x2A7819605465FBCE",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_PLAYER_GROUP",
+      "name": "GET_PLAYER_GROUP",
+      "hash": "0x9BAB31815159ABCF",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x21BC190",
+      "candidates": [
+        {
+          "offset": "0x21BC190",
+          "file_offset": "0x21C0190",
+          "anchor_offset": "0x21922C7",
+          "anchor_file_offset": "0x21962C7",
+          "hash": "0x9BAB31815159ABCF",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_CAN_TELEPORT_TO_GROUP_LEADER",
+      "name": "SET_PED_CAN_TELEPORT_TO_GROUP_LEADER",
+      "hash": "0x2E2F4240B3F24647",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x211BFA0",
+      "candidates": [
+        {
+          "offset": "0x211BFA0",
+          "file_offset": "0x211FFA0",
+          "anchor_offset": "0x20AEFF7",
+          "anchor_file_offset": "0x20B2FF7",
+          "hash": "0x2E2F4240B3F24647",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_RELATIONSHIP_GROUP_HASH",
+      "name": "SET_PED_RELATIONSHIP_GROUP_HASH",
+      "hash": "0xC80A74AC829DDD92",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x211EAE0",
+      "candidates": [
+        {
+          "offset": "0x211EAE0",
+          "file_offset": "0x2122AE0",
+          "anchor_offset": "0x20B3887",
+          "anchor_file_offset": "0x20B7887",
+          "hash": "0xC80A74AC829DDD92",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_PED_RELATIONSHIP_GROUP_HASH",
+      "name": "GET_PED_RELATIONSHIP_GROUP_HASH",
+      "hash": "0x7DBDD04862D95F04",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x211F060",
+      "candidates": [
+        {
+          "offset": "0x211F060",
+          "file_offset": "0x2123060",
+          "anchor_offset": "0x20B4457",
+          "anchor_file_offset": "0x20B8457",
+          "hash": "0x7DBDD04862D95F04",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_AS_COP",
+      "name": "SET_PED_AS_COP",
+      "hash": "0xBB03C38DD3FB7FFD",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2123110",
+      "candidates": [
+        {
+          "offset": "0x2123110",
+          "file_offset": "0x2127110",
+          "anchor_offset": "0x20BC137",
+          "anchor_file_offset": "0x20C0137",
+          "hash": "0xBB03C38DD3FB7FFD",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_COMBAT_ATTRIBUTES",
+      "name": "SET_PED_COMBAT_ATTRIBUTES",
+      "hash": "0x9F7794730795E019",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2133A00",
+      "candidates": [
+        {
+          "offset": "0x2133A00",
+          "file_offset": "0x2137A00",
+          "anchor_offset": "0x20D5127",
+          "anchor_file_offset": "0x20D9127",
+          "hash": "0x9F7794730795E019",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_ACCURACY",
+      "name": "SET_PED_ACCURACY",
+      "hash": "0x7AEFB85C1D49DEB6",
+      "fallback_offset": "0x21127E0",
+      "status": "resolved",
+      "offset": "0x21127E0",
+      "candidates": [
+        {
+          "offset": "0x21127E0",
+          "file_offset": "0x21167E0",
+          "anchor_offset": "0x209D987",
+          "anchor_file_offset": "0x20A1987",
+          "hash": "0x7AEFB85C1D49DEB6",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_BLOCKING_OF_NON_TEMPORARY_EVENTS",
+      "name": "SET_BLOCKING_OF_NON_TEMPORARY_EVENTS",
+      "hash": "0x9F8AA94D6D97DBF4",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2128060",
+      "candidates": [
+        {
+          "offset": "0x2128060",
+          "file_offset": "0x212C060",
+          "anchor_offset": "0x20C4177",
+          "anchor_file_offset": "0x20C8177",
+          "hash": "0x9F8AA94D6D97DBF4",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_KEEP_TASK",
+      "name": "SET_PED_KEEP_TASK",
+      "hash": "0x971D38760FBC02EF",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2125920",
+      "candidates": [
+        {
+          "offset": "0x2125920",
+          "file_offset": "0x2129920",
+          "anchor_offset": "0x20C0307",
+          "anchor_file_offset": "0x20C4307",
+          "hash": "0x971D38760FBC02EF",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_AS_TEMP_PLAYER_HORSE",
+      "name": "SET_PED_AS_TEMP_PLAYER_HORSE",
+      "hash": "0x227B06324234FB09",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x21C2730",
+      "candidates": [
+        {
+          "offset": "0x21C2730",
+          "file_offset": "0x21C6730",
+          "anchor_offset": "0x21A10B7",
+          "anchor_file_offset": "0x21A50B7",
+          "hash": "0x227B06324234FB09",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_AS_SADDLE_HORSE_FOR_PLAYER",
+      "name": "_SET_PED_AS_SADDLE_HORSE_FOR_PLAYER",
+      "hash": "0xD2CB0FB0FDCB473D",
+      "fallback_offset": "0x21C2650",
+      "status": "resolved",
+      "offset": "0x21C2650",
+      "candidates": [
+        {
+          "offset": "0x21C2650",
+          "file_offset": "0x21C6650",
+          "anchor_offset": "0x21A0D57",
+          "anchor_file_offset": "0x21A4D57",
+          "hash": "0xD2CB0FB0FDCB473D",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_SADDLE_HORSE_FOR_PLAYER",
+      "name": "_GET_SADDLE_HORSE_FOR_PLAYER",
+      "hash": "0xB48050D326E9A2F3",
+      "fallback_offset": "0x21C2660",
+      "status": "resolved",
+      "offset": "0x21C2660",
+      "candidates": [
+        {
+          "offset": "0x21C2660",
+          "file_offset": "0x21C6660",
+          "anchor_offset": "0x21A0F07",
+          "anchor_file_offset": "0x21A4F07",
+          "hash": "0xB48050D326E9A2F3",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_MOUNT_BONDING_LEVEL",
+      "name": "_SET_MOUNT_BONDING_LEVEL",
+      "hash": "0xA69899995997A63B",
+      "fallback_offset": "0x2115E40",
+      "status": "resolved",
+      "offset": "0x2115E40",
+      "candidates": [
+        {
+          "offset": "0x2115E40",
+          "file_offset": "0x2119E40",
+          "anchor_offset": "0x20A3EC7",
+          "anchor_file_offset": "0x20A7EC7",
+          "hash": "0xA69899995997A63B",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_BOOST_PLAYER_HORSE_SPEED_FOR_TIME",
+      "name": "BOOST_PLAYER_HORSE_SPEED_FOR_TIME",
+      "hash": "0x9C28F828EE674FA",
+      "fallback_offset": "0x21C2B30",
+      "status": "resolved",
+      "offset": "0x21C2B30",
+      "candidates": [
+        {
+          "offset": "0x21C2B30",
+          "file_offset": "0x21C6B30",
+          "anchor_offset": "0x21A1927",
+          "anchor_file_offset": "0x21A5927",
+          "hash": "0x9C28F828EE674FA",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_VEHICLE_PED_IS_IN",
+      "name": "GET_VEHICLE_PED_IS_IN",
+      "hash": "0x9A9112A0FE9A4713",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2113400",
+      "candidates": [
+        {
+          "offset": "0x2113400",
+          "file_offset": "0x2117400",
+          "anchor_offset": "0x209EC17",
+          "anchor_file_offset": "0x20A2C17",
+          "hash": "0x9A9112A0FE9A4713",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_VEHICLE_PED_IS_USING",
+      "name": "GET_VEHICLE_PED_IS_USING",
+      "hash": "0x6094AD011A2EA87D",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2121FC0",
+      "candidates": [
+        {
+          "offset": "0x2121FC0",
+          "file_offset": "0x2125FC0",
+          "anchor_offset": "0x20BA637",
+          "anchor_file_offset": "0x20BE637",
+          "hash": "0x6094AD011A2EA87D",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GIVE_WEAPON_TO_PED",
+      "name": "GIVE_WEAPON_TO_PED",
+      "hash": "0x5E3BDDBCB83F3D84",
+      "fallback_offset": "0x23F5990",
+      "status": "resolved",
+      "offset": "0x23F5990",
+      "candidates": [
+        {
+          "offset": "0x23F5990",
+          "file_offset": "0x23F9990",
+          "anchor_offset": "0x23DE557",
+          "anchor_file_offset": "0x23E2557",
+          "hash": "0x5E3BDDBCB83F3D84",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_AMMO",
+      "name": "SET_PED_AMMO",
+      "hash": "0x14E56BC5B5DB6A19",
+      "fallback_offset": "0x23F4A30",
+      "status": "resolved",
+      "offset": "0x23F4A30",
+      "candidates": [
+        {
+          "offset": "0x23F4A30",
+          "file_offset": "0x23F8A30",
+          "anchor_offset": "0x23DAF57",
+          "anchor_file_offset": "0x23DEF57",
+          "hash": "0x14E56BC5B5DB6A19",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_AMMO_BY_TYPE",
+      "name": "SET_PED_AMMO_BY_TYPE",
+      "hash": "0x5FD1E1F011E76D7E",
+      "fallback_offset": "0x23F54B0",
+      "status": "resolved",
+      "offset": "0x23F54B0",
+      "candidates": [
+        {
+          "offset": "0x23F54B0",
+          "file_offset": "0x23F94B0",
+          "anchor_offset": "0x23DC8A7",
+          "anchor_file_offset": "0x23E08A7",
+          "hash": "0x5FD1E1F011E76D7E",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_PED_AMMO_TYPE_FROM_WEAPON",
+      "name": "GET_PED_AMMO_TYPE_FROM_WEAPON",
+      "hash": "0x7FEAD38B326B9F74",
+      "fallback_offset": "0x23F5630",
+      "status": "resolved",
+      "offset": "0x23F5630",
+      "candidates": [
+        {
+          "offset": "0x23F5630",
+          "file_offset": "0x23F9630",
+          "anchor_offset": "0x23DCF67",
+          "anchor_file_offset": "0x23E0F67",
+          "hash": "0x7FEAD38B326B9F74",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_INFINITE_AMMO",
+      "name": "SET_PED_INFINITE_AMMO",
+      "hash": "0x3EDCB0505123623B",
+      "fallback_offset": "0x23F4F30",
+      "status": "resolved",
+      "offset": "0x23F4F30",
+      "candidates": [
+        {
+          "offset": "0x23F4F30",
+          "file_offset": "0x23F8F30",
+          "anchor_offset": "0x23DB977",
+          "anchor_file_offset": "0x23DF977",
+          "hash": "0x3EDCB0505123623B",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_INFINITE_AMMO_CLIP",
+      "name": "_SET_PED_INFINITE_AMMO_CLIP",
+      "hash": "0xFBAA1E06B6BCA741",
+      "fallback_offset": "0x23F4F50",
+      "status": "resolved",
+      "offset": "0x23F4F50",
+      "candidates": [
+        {
+          "offset": "0x23F4F50",
+          "file_offset": "0x23F8F50",
+          "anchor_offset": "0x23DBB27",
+          "anchor_file_offset": "0x23DFB27",
+          "hash": "0xFBAA1E06B6BCA741",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_ENABLE_ALL_SPECIAL_AMMO_FOR_PED",
+      "name": "_ENABLE_ALL_SPECIAL_AMMO_FOR_PED",
+      "hash": "0x404514D231DB27A0",
+      "fallback_offset": "0x23FD730",
+      "status": "resolved",
+      "offset": "0x23FD730",
+      "candidates": [
+        {
+          "offset": "0x23FD730",
+          "file_offset": "0x2401730",
+          "anchor_offset": "0x23F05E7",
+          "anchor_file_offset": "0x23F45E7",
+          "hash": "0x404514D231DB27A0",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_ADD_AMMO_TO_PED_BY_TYPE",
+      "name": "_ADD_AMMO_TO_PED_BY_TYPE",
+      "hash": "0x106A811C6D3035F3",
+      "fallback_offset": "0x23F46C0",
+      "status": "resolved",
+      "offset": "0x23F46C0",
+      "candidates": [
+        {
+          "offset": "0x23F46C0",
+          "file_offset": "0x23F86C0",
+          "anchor_offset": "0x23DA897",
+          "anchor_file_offset": "0x23DE897",
+          "hash": "0x106A811C6D3035F3",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_CURRENT_PED_WEAPON",
+      "name": "SET_CURRENT_PED_WEAPON",
+      "hash": "0xADF692B254977C0C",
+      "fallback_offset": "0x23F5D50",
+      "status": "resolved",
+      "offset": "0x23F5D50",
+      "candidates": [
+        {
+          "offset": "0x23F5D50",
+          "file_offset": "0x23F9D50",
+          "anchor_offset": "0x23DEF77",
+          "anchor_file_offset": "0x23E2F77",
+          "hash": "0xADF692B254977C0C",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_CURRENT_PED_WEAPON",
+      "name": "GET_CURRENT_PED_WEAPON",
+      "hash": "0x3A87E44BB9A01D54",
+      "fallback_offset": "0x23F6170",
+      "status": "resolved",
+      "offset": "0x23F6170",
+      "candidates": [
+        {
+          "offset": "0x23F6170",
+          "file_offset": "0x23FA170",
+          "anchor_offset": "0x23DF127",
+          "anchor_file_offset": "0x23E3127",
+          "hash": "0x3A87E44BB9A01D54",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_BEST_PED_WEAPON",
+      "name": "GET_BEST_PED_WEAPON",
+      "hash": "0x8483E98E8B888AE2",
+      "fallback_offset": "0x23F66D0",
+      "status": "resolved",
+      "offset": "0x23F66D0",
+      "candidates": [
+        {
+          "offset": "0x23F66D0",
+          "file_offset": "0x23FA6D0",
+          "anchor_offset": "0x23DFB47",
+          "anchor_file_offset": "0x23E3B47",
+          "hash": "0x8483E98E8B888AE2",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_REMOVE_ALL_PED_WEAPONS",
+      "name": "REMOVE_ALL_PED_WEAPONS",
+      "hash": "0xF25DF915FA38C5F3",
+      "fallback_offset": "0x23F7B50",
+      "status": "resolved",
+      "offset": "0x23F7B50",
+      "candidates": [
+        {
+          "offset": "0x23F7B50",
+          "file_offset": "0x23FBB50",
+          "anchor_offset": "0x23E1EB7",
+          "anchor_file_offset": "0x23E5EB7",
+          "hash": "0xF25DF915FA38C5F3",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_SHOOT_RATE",
+      "name": "SET_PED_SHOOT_RATE",
+      "hash": "0x614DA022990752DC",
+      "fallback_offset": "0x2120150",
+      "status": "resolved",
+      "offset": "0x2120150",
+      "candidates": [
+        {
+          "offset": "0x2120150",
+          "file_offset": "0x2124150",
+          "anchor_offset": "0x20B6107",
+          "anchor_file_offset": "0x20BA107",
+          "hash": "0x614DA022990752DC",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PED_FIRING_PATTERN",
+      "name": "SET_PED_FIRING_PATTERN",
+      "hash": "0x9AC577F5A12AD8A9",
+      "fallback_offset": "0x211FD60",
+      "status": "resolved",
+      "offset": "0x211FD60",
+      "candidates": [
+        {
+          "offset": "0x211FD60",
+          "file_offset": "0x2123D60",
+          "anchor_offset": "0x20B5BF7",
+          "anchor_file_offset": "0x20B9BF7",
+          "hash": "0x9AC577F5A12AD8A9",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PLAYER_WEAPON_DAMAGE_MODIFIER",
+      "name": "SET_PLAYER_WEAPON_DAMAGE_MODIFIER",
+      "hash": "0x94D529F7B73D7A85",
+      "fallback_offset": "0x21C2C60",
+      "status": "resolved",
+      "offset": "0x21C2C60",
+      "candidates": [
+        {
+          "offset": "0x21C2C60",
+          "file_offset": "0x21C6C60",
+          "anchor_offset": "0x21A1AD7",
+          "anchor_file_offset": "0x21A5AD7",
+          "hash": "0x94D529F7B73D7A85",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PLAYER_EXPLOSIVE_WEAPON_DAMAGE_MODIFIER",
+      "name": "_SET_PLAYER_EXPLOSIVE_WEAPON_DAMAGE_MODIFIER",
+      "hash": "0x2D3ACE3DE0A2B622",
+      "fallback_offset": "0x21C2F90",
+      "status": "resolved",
+      "offset": "0x21C2F90",
+      "candidates": [
+        {
+          "offset": "0x21C2F90",
+          "file_offset": "0x21C6F90",
+          "anchor_offset": "0x21A2197",
+          "anchor_file_offset": "0x21A6197",
+          "hash": "0x2D3ACE3DE0A2B622",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_PLAYER_TOTAL_ACCURACY_MODIFIER",
+      "name": "_SET_PLAYER_TOTAL_ACCURACY_MODIFIER",
+      "hash": "0x967FF5BC0CFE6D26",
+      "fallback_offset": "0x21C3F20",
+      "status": "resolved",
+      "offset": "0x21C3F20",
+      "candidates": [
+        {
+          "offset": "0x21C3F20",
+          "file_offset": "0x21C7F20",
+          "anchor_offset": "0x21A3FF7",
+          "anchor_file_offset": "0x21A7FF7",
+          "hash": "0x967FF5BC0CFE6D26",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_PED_LAST_WEAPON_IMPACT_COORD",
+      "name": "GET_PED_LAST_WEAPON_IMPACT_COORD",
+      "hash": "0x6C4D0409BA1A2BC2",
+      "fallback_offset": "0x23F8460",
+      "status": "resolved",
+      "offset": "0x23F8460",
+      "candidates": [
+        {
+          "offset": "0x23F8460",
+          "file_offset": "0x23FC460",
+          "anchor_offset": "0x23E32F7",
+          "anchor_file_offset": "0x23E72F7",
+          "hash": "0x6C4D0409BA1A2BC2",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GIVE_WEAPON_COMPONENT_TO_ENTITY",
+      "name": "_GIVE_WEAPON_COMPONENT_TO_ENTITY",
+      "hash": "0x74C9090FDD1BB48E",
+      "fallback_offset": "0x23FA620",
+      "status": "resolved",
+      "offset": "0x23FA620",
+      "candidates": [
+        {
+          "offset": "0x23FA620",
+          "file_offset": "0x23FE620",
+          "anchor_offset": "0x23E8097",
+          "anchor_file_offset": "0x23EC097",
+          "hash": "0x74C9090FDD1BB48E",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_ALLOW_DUAL_WIELD",
+      "name": "_SET_ALLOW_DUAL_WIELD",
+      "hash": "0x83B8D50EB9446BBA",
+      "fallback_offset": "0x23FBC80",
+      "status": "resolved",
+      "offset": "0x23FBC80",
+      "candidates": [
+        {
+          "offset": "0x23FBC80",
+          "file_offset": "0x23FFC80",
+          "anchor_offset": "0x23EAC77",
+          "anchor_file_offset": "0x23EEC77",
+          "hash": "0x83B8D50EB9446BBA",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_ATTACH_WEAPON_TO_HORSE_HOLSTER",
+      "name": "_ATTACH_WEAPON_TO_HORSE_HOLSTER",
+      "hash": "0x14FF0C2545527F9B",
+      "fallback_offset": "0x23F9C50",
+      "status": "resolved",
+      "offset": "0x23F9C50",
+      "candidates": [
+        {
+          "offset": "0x23F9C50",
+          "file_offset": "0x23FDC50",
+          "anchor_offset": "0x23E6C57",
+          "anchor_file_offset": "0x23EAC57",
+          "hash": "0x14FF0C2545527F9B",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_DELETE_WEAPON_OBJECTS_ON_HORSE",
+      "name": "_DELETE_WEAPON_OBJECTS_ON_HORSE",
+      "hash": "0xD4C6E24D955FF061",
+      "fallback_offset": "0x23F9C70",
+      "status": "resolved",
+      "offset": "0x23F9C70",
+      "candidates": [
+        {
+          "offset": "0x23F9C70",
+          "file_offset": "0x23FDC70",
+          "anchor_offset": "0x23E6E07",
+          "anchor_file_offset": "0x23EAE07",
+          "hash": "0xD4C6E24D955FF061",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_CREATE_PED",
+      "name": "CREATE_PED",
+      "hash": "0xD49F9B0955C367DE",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2110C60",
+      "candidates": [
+        {
+          "offset": "0x2110C60",
+          "file_offset": "0x2114C60",
+          "anchor_offset": "0x209A027",
+          "anchor_file_offset": "0x209E027",
+          "hash": "0xD49F9B0955C367DE",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_CREATE_VEHICLE",
+      "name": "CREATE_VEHICLE",
+      "hash": "0xAF35D0D2583051B0",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x238D1D0",
+      "candidates": [
+        {
+          "offset": "0x238D1D0",
+          "file_offset": "0x23911D0",
+          "anchor_offset": "0x235FBF7",
+          "anchor_file_offset": "0x2363BF7",
+          "hash": "0xAF35D0D2583051B0",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_CLOSEST_PED",
+      "name": "GET_CLOSEST_PED",
+      "hash": "0xC33AB876A77F8164",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x21289C0",
+      "candidates": [
+        {
+          "offset": "0x21289C0",
+          "file_offset": "0x212C9C0",
+          "anchor_offset": "0x20C55B7",
+          "anchor_file_offset": "0x20C95B7",
+          "hash": "0xC33AB876A77F8164",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_VEHICLE_FIXED",
+      "name": "SET_VEHICLE_FIXED",
+      "hash": "0x79811282A9D1AE56",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2396290",
+      "candidates": [
+        {
+          "offset": "0x2396290",
+          "file_offset": "0x239A290",
+          "anchor_offset": "0x2375287",
+          "anchor_file_offset": "0x2379287",
+          "hash": "0x79811282A9D1AE56",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_VEHICLE_ENGINE_HEALTH",
+      "name": "SET_VEHICLE_ENGINE_HEALTH",
+      "hash": "0x8BDC5B998B4654EF",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2396DE0",
+      "candidates": [
+        {
+          "offset": "0x2396DE0",
+          "file_offset": "0x239ADE0",
+          "anchor_offset": "0x2376877",
+          "anchor_file_offset": "0x237A877",
+          "hash": "0x8BDC5B998B4654EF",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_VEHICLE_BODY_HEALTH",
+      "name": "SET_VEHICLE_BODY_HEALTH",
+      "hash": "0x55CCAAE4F28C67A0",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x239B1F0",
+      "candidates": [
+        {
+          "offset": "0x239B1F0",
+          "file_offset": "0x239F1F0",
+          "anchor_offset": "0x237EDC7",
+          "anchor_file_offset": "0x2382DC7",
+          "hash": "0x55CCAAE4F28C67A0",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_VEHICLE_FORWARD_SPEED",
+      "name": "SET_VEHICLE_FORWARD_SPEED",
+      "hash": "0xF9F92AF49F12F6E7",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x238F9A0",
+      "candidates": [
+        {
+          "offset": "0x238F9A0",
+          "file_offset": "0x23939A0",
+          "anchor_offset": "0x23658C7",
+          "anchor_file_offset": "0x23698C7",
+          "hash": "0xF9F92AF49F12F6E7",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_VEHICLE_TINT",
+      "name": "_SET_VEHICLE_TINT",
+      "hash": "0x8268B098F6FCA4E2",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2397BD0",
+      "candidates": [
+        {
+          "offset": "0x2397BD0",
+          "file_offset": "0x239BBD0",
+          "anchor_offset": "0x2377E67",
+          "anchor_file_offset": "0x237BE67",
+          "hash": "0x8268B098F6FCA4E2",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_VEHICLE_ENGINE_HEALTH",
+      "name": "GET_VEHICLE_ENGINE_HEALTH",
+      "hash": "0x90DBFFAC43B22081",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2396D20",
+      "candidates": [
+        {
+          "offset": "0x2396D20",
+          "file_offset": "0x239AD20",
+          "anchor_offset": "0x23766C7",
+          "anchor_file_offset": "0x237A6C7",
+          "hash": "0x90DBFFAC43B22081",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_VEHICLE_BODY_HEALTH",
+      "name": "GET_VEHICLE_BODY_HEALTH",
+      "hash": "0x42113B857E33C16E",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x239B140",
+      "candidates": [
+        {
+          "offset": "0x239B140",
+          "file_offset": "0x239F140",
+          "anchor_offset": "0x237EC17",
+          "anchor_file_offset": "0x2382C17",
+          "hash": "0x42113B857E33C16E",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_VEHICLE_ON_GROUND_PROPERLY",
+      "name": "SET_VEHICLE_ON_GROUND_PROPERLY",
+      "hash": "0x7263332501E07F52",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x238D8F0",
+      "candidates": [
+        {
+          "offset": "0x238D8F0",
+          "file_offset": "0x23918F0",
+          "anchor_offset": "0x2360E87",
+          "anchor_file_offset": "0x2364E87",
+          "hash": "0x7263332501E07F52",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_TASK_FOLLOW_TO_OFFSET_OF_ENTITY",
+      "name": "TASK_FOLLOW_TO_OFFSET_OF_ENTITY",
+      "hash": "0x304AE42E357B8C7E",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x22DD4D0",
+      "candidates": [
+        {
+          "offset": "0x22DD4D0",
+          "file_offset": "0x22E14D0",
+          "anchor_offset": "0x2294437",
+          "anchor_file_offset": "0x2298437",
+          "hash": "0x304AE42E357B8C7E",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_TASK_GO_TO_ENTITY",
+      "name": "TASK_GO_TO_ENTITY",
+      "hash": "0x6A071245EB0D1882",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x22DD9E0",
+      "candidates": [
+        {
+          "offset": "0x22DD9E0",
+          "file_offset": "0x22E19E0",
+          "anchor_offset": "0x2295F37",
+          "anchor_file_offset": "0x2299F37",
+          "hash": "0x6A071245EB0D1882",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_TASK_COMBAT_PED",
+      "name": "TASK_COMBAT_PED",
+      "hash": "0xF166E48407BAC484",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x22E5DF0",
+      "candidates": [
+        {
+          "offset": "0x22E5DF0",
+          "file_offset": "0x22E9DF0",
+          "anchor_offset": "0x22AAFA7",
+          "anchor_file_offset": "0x22AEFA7",
+          "hash": "0xF166E48407BAC484",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_TASK_STAND_STILL",
+      "name": "TASK_STAND_STILL",
+      "hash": "0x919BE13EED931959",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x22DCBC0",
+      "candidates": [
+        {
+          "offset": "0x22DCBC0",
+          "file_offset": "0x22E0BC0",
+          "anchor_offset": "0x2291A07",
+          "anchor_file_offset": "0x2295A07",
+          "hash": "0x919BE13EED931959",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_TASK_GUARD_CURRENT_POSITION",
+      "name": "TASK_GUARD_CURRENT_POSITION",
+      "hash": "0x4A58A47A72E3FCB4",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x22E6170",
+      "candidates": [
+        {
+          "offset": "0x22E6170",
+          "file_offset": "0x22EA170",
+          "anchor_offset": "0x22ACAA7",
+          "anchor_file_offset": "0x22B0AA7",
+          "hash": "0x4A58A47A72E3FCB4",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_TASK_MOUNT_ANIMAL",
+      "name": "TASK_MOUNT_ANIMAL",
+      "hash": "0x92DB0739813C5186",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x22DD280",
+      "candidates": [
+        {
+          "offset": "0x22DD280",
+          "file_offset": "0x22E1280",
+          "anchor_offset": "0x2293867",
+          "anchor_file_offset": "0x2297867",
+          "hash": "0x92DB0739813C5186",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_TASK_LOOK_AT_ENTITY",
+      "name": "TASK_LOOK_AT_ENTITY",
+      "hash": "0x69F4BE8C8CC4796C",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x22E1EC0",
+      "candidates": [
+        {
+          "offset": "0x22E1EC0",
+          "file_offset": "0x22E5EC0",
+          "anchor_offset": "0x22A12B7",
+          "anchor_file_offset": "0x22A52B7",
+          "hash": "0x69F4BE8C8CC4796C",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_IS_PED_RUNNING",
+      "name": "IS_PED_RUNNING",
+      "hash": "0xC5286FFC176F28A2",
+      "fallback_offset": "0x22F2430",
+      "status": "resolved",
+      "offset": "0x22F2430",
+      "candidates": [
+        {
+          "offset": "0x22F2430",
+          "file_offset": "0x22F6430",
+          "anchor_offset": "0x22C89D7",
+          "anchor_file_offset": "0x22CC9D7",
+          "hash": "0xC5286FFC176F28A2",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_IS_PED_SPRINTING",
+      "name": "IS_PED_SPRINTING",
+      "hash": "0x57E457CD2C0FC168",
+      "fallback_offset": "0x22F2560",
+      "status": "resolved",
+      "offset": "0x22F2560",
+      "candidates": [
+        {
+          "offset": "0x22F2560",
+          "file_offset": "0x22F6560",
+          "anchor_offset": "0x22C8B87",
+          "anchor_file_offset": "0x22CCB87",
+          "hash": "0x57E457CD2C0FC168",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_IS_PED_RAGDOLL",
+      "name": "IS_PED_RAGDOLL",
+      "hash": "0x47E4E977581C5B55",
+      "fallback_offset": "0x2129130",
+      "status": "resolved",
+      "offset": "0x2129130",
+      "candidates": [
+        {
+          "offset": "0x2129130",
+          "file_offset": "0x212D130",
+          "anchor_offset": "0x20C5FD7",
+          "anchor_file_offset": "0x20C9FD7",
+          "hash": "0x47E4E977581C5B55",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_IS_PED_JUMPING",
+      "name": "IS_PED_JUMPING",
+      "hash": "0xCEDABC5900A0BF97",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2119B40",
+      "candidates": [
+        {
+          "offset": "0x2119B40",
+          "file_offset": "0x211DB40",
+          "anchor_offset": "0x20AB187",
+          "anchor_file_offset": "0x20AF187",
+          "hash": "0xCEDABC5900A0BF97",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_WEATHER_TYPE",
+      "name": "SET_WEATHER_TYPE",
+      "hash": "0x59174F1AFE095B5A",
+      "fallback_offset": "0x1F7EDF0",
+      "status": "resolved",
+      "offset": "0x1F7EDF0",
+      "candidates": [
+        {
+          "offset": "0x1F7EDF0",
+          "file_offset": "0x1F82DF0",
+          "anchor_offset": "0x1F5FB87",
+          "anchor_file_offset": "0x1F63B87",
+          "hash": "0x59174F1AFE095B5A",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_CURR_WEATHER_STATE",
+      "name": "SET_CURR_WEATHER_STATE",
+      "hash": "0xFA3E3CA8A1DE6D5D",
+      "fallback_offset": "0x1F7F0B0",
+      "status": "resolved",
+      "offset": "0x1F7F0B0",
+      "candidates": [
+        {
+          "offset": "0x1F7F0B0",
+          "file_offset": "0x1F830B0",
+          "anchor_offset": "0x1F60907",
+          "anchor_file_offset": "0x1F64907",
+          "hash": "0xFA3E3CA8A1DE6D5D",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_WEATHER_TYPE_FROZEN",
+      "name": "_SET_WEATHER_TYPE_FROZEN",
+      "hash": "0xD74ACDF7DB8114AF",
+      "fallback_offset": "0x1F7F140",
+      "status": "resolved",
+      "offset": "0x1F7F140",
+      "candidates": [
+        {
+          "offset": "0x1F7F140",
+          "file_offset": "0x1F83140",
+          "anchor_offset": "0x1F60AB7",
+          "anchor_file_offset": "0x1F64AB7",
+          "hash": "0xD74ACDF7DB8114AF",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_CLOCK_TIME",
+      "name": "SET_CLOCK_TIME",
+      "hash": "0x3A52C59FFB2DEED8",
+      "fallback_offset": "0x1DC8830",
+      "status": "resolved",
+      "offset": "0x1DC8830",
+      "candidates": [
+        {
+          "offset": "0x1DC8830",
+          "file_offset": "0x1DCC830",
+          "anchor_offset": "0x1DC65D7",
+          "anchor_file_offset": "0x1DCA5D7",
+          "hash": "0x3A52C59FFB2DEED8",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_PAUSE_CLOCK",
+      "name": "PAUSE_CLOCK",
+      "hash": "0x4D1A590C92BF377E",
+      "fallback_offset": "0x1DC8910",
+      "status": "resolved",
+      "offset": "0x1DC8910",
+      "candidates": [
+        {
+          "offset": "0x1DC8910",
+          "file_offset": "0x1DCC910",
+          "anchor_offset": "0x1DC6787",
+          "anchor_file_offset": "0x1DCA787",
+          "hash": "0x4D1A590C92BF377E",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_CLOCK_HOURS",
+      "name": "GET_CLOCK_HOURS",
+      "hash": "0xC82CF208C2B19199",
+      "fallback_offset": "0x1DC89A0",
+      "status": "resolved",
+      "offset": "0x1DC89A0",
+      "candidates": [
+        {
+          "offset": "0x1DC89A0",
+          "file_offset": "0x1DCC9A0",
+          "anchor_offset": "0x1DC6E47",
+          "anchor_file_offset": "0x1DCAE47",
+          "hash": "0xC82CF208C2B19199",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_CLOCK_MINUTES",
+      "name": "GET_CLOCK_MINUTES",
+      "hash": "0x4E162231B823DBBF",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1DC89B0",
+      "candidates": [
+        {
+          "offset": "0x1DC89B0",
+          "file_offset": "0x1DCC9B0",
+          "anchor_offset": "0x1DC6FF7",
+          "anchor_file_offset": "0x1DCAFF7",
+          "hash": "0x4E162231B823DBBF",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_CLEAR_AREA",
+      "name": "CLEAR_AREA",
+      "hash": "0x3B882A96EA77D5B1",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1F80700",
+      "candidates": [
+        {
+          "offset": "0x1F80700",
+          "file_offset": "0x1F84700",
+          "anchor_offset": "0x1F671A7",
+          "anchor_file_offset": "0x1F6B1A7",
+          "hash": "0x3B882A96EA77D5B1",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_DISPLAY_RADAR",
+      "name": "DISPLAY_RADAR",
+      "hash": "0x1B3DA717B9AFF828",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1F42FB0",
+      "candidates": [
+        {
+          "offset": "0x1F42FB0",
+          "file_offset": "0x1F46FB0",
+          "anchor_offset": "0x1F3D157",
+          "anchor_file_offset": "0x1F41157",
+          "hash": "0x1B3DA717B9AFF828",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_MINIMAP_HIDE_FOW",
+      "name": "SET_MINIMAP_HIDE_FOW",
+      "hash": "0x4B8F743A4A6D2FF8",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1F431C0",
+      "candidates": [
+        {
+          "offset": "0x1F431C0",
+          "file_offset": "0x1F471C0",
+          "anchor_offset": "0x1F3D9C7",
+          "anchor_file_offset": "0x1F419C7",
+          "hash": "0x4B8F743A4A6D2FF8",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_MONEY_GET_CASH_BALANCE",
+      "name": "_MONEY_GET_CASH_BALANCE",
+      "hash": "0xC02DABFA3B98176",
+      "fallback_offset": "0x1F8C120",
+      "status": "resolved",
+      "offset": "0x1F8C120",
+      "candidates": [
+        {
+          "offset": "0x1F8C120",
+          "file_offset": "0x1F90120",
+          "anchor_offset": "0x1F8B377",
+          "anchor_file_offset": "0x1F8F377",
+          "hash": "0xC02DABFA3B98176",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_MONEY_INCREMENT_CASH_BALANCE",
+      "name": "_MONEY_INCREMENT_CASH_BALANCE",
+      "hash": "0xBC3422DC91667621",
+      "fallback_offset": "0x1F8C1C0",
+      "status": "resolved",
+      "offset": "0x1F8C1C0",
+      "candidates": [
+        {
+          "offset": "0x1F8C1C0",
+          "file_offset": "0x1F901C0",
+          "anchor_offset": "0x1F8B6D7",
+          "anchor_file_offset": "0x1F8F6D7",
+          "hash": "0xBC3422DC91667621",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_MONEY_DECREMENT_CASH_BALANCE",
+      "name": "_MONEY_DECREMENT_CASH_BALANCE",
+      "hash": "0x466BC8769CF26A7A",
+      "fallback_offset": "0x1F8C150",
+      "status": "resolved",
+      "offset": "0x1F8C150",
+      "candidates": [
+        {
+          "offset": "0x1F8C150",
+          "file_offset": "0x1F90150",
+          "anchor_offset": "0x1F8B527",
+          "anchor_file_offset": "0x1F8F527",
+          "hash": "0x466BC8769CF26A7A",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_GROUND_Z_FOR_3D_COORD",
+      "name": "GET_GROUND_Z_FOR_3D_COORD",
+      "hash": "0x24FA4267BB8D2431",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1F7FA80",
+      "candidates": [
+        {
+          "offset": "0x1F7FA80",
+          "file_offset": "0x1F83A80",
+          "anchor_offset": "0x1F64927",
+          "anchor_file_offset": "0x1F68927",
+          "hash": "0x24FA4267BB8D2431",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_REQUEST_SCRIPT",
+      "name": "REQUEST_SCRIPT",
+      "hash": "0x46ED607DDD40D7FE",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x21FC280",
+      "candidates": [
+        {
+          "offset": "0x21FC280",
+          "file_offset": "0x2200280",
+          "anchor_offset": "0x21F3397",
+          "anchor_file_offset": "0x21F7397",
+          "hash": "0x46ED607DDD40D7FE",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_START_NEW_SCRIPT",
+      "name": "START_NEW_SCRIPT",
+      "hash": "0xE81651AD79516E48",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x21F1000",
+      "candidates": [
+        {
+          "offset": "0x21F1000",
+          "file_offset": "0x21F5000",
+          "anchor_offset": "0x21FAA5F",
+          "anchor_file_offset": "0x21FEA5F",
+          "hash": "0xE81651AD79516E48",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_DOES_SCRIPT_EXIST",
+      "name": "DOES_SCRIPT_EXIST",
+      "hash": "0x552B171E3F69E5AE",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x21FC910",
+      "candidates": [
+        {
+          "offset": "0x21FC910",
+          "file_offset": "0x2200910",
+          "anchor_offset": "0x21F38A7",
+          "anchor_file_offset": "0x21F78A7",
+          "hash": "0x552B171E3F69E5AE",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_SET_SCRIPT_AS_NO_LONGER_NEEDED",
+      "name": "SET_SCRIPT_AS_NO_LONGER_NEEDED",
+      "hash": "0x86D3067E1CFD1C",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x21FC450",
+      "candidates": [
+        {
+          "offset": "0x21FC450",
+          "file_offset": "0x2200450",
+          "anchor_offset": "0x21F3547",
+          "anchor_file_offset": "0x21F7547",
+          "hash": "0x86D3067E1CFD1C",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_UILOG_SET_CACHED_OBJECTIVE",
+      "name": "_UILOG_SET_CACHED_OBJECTIVE",
+      "hash": "0xFA233F8FE190514C",
+      "fallback_offset": "0x2321A40",
+      "status": "resolved",
+      "offset": "0x2321A40",
+      "candidates": [
+        {
+          "offset": "0x2321A40",
+          "file_offset": "0x2325A40",
+          "anchor_offset": "0x231F727",
+          "anchor_file_offset": "0x2323727",
+          "hash": "0xFA233F8FE190514C",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_UILOG_PRINT_CACHED_OBJECTIVE",
+      "name": "_UILOG_PRINT_CACHED_OBJECTIVE",
+      "hash": "0xE9990552DEC71600",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2321B30",
+      "candidates": [
+        {
+          "offset": "0x2321B30",
+          "file_offset": "0x2325B30",
+          "anchor_offset": "0x2320147",
+          "anchor_file_offset": "0x2324147",
+          "hash": "0xE9990552DEC71600",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_UILOG_CLEAR_CACHED_OBJECTIVE",
+      "name": "_UILOG_CLEAR_CACHED_OBJECTIVE",
+      "hash": "0xDFF0D417277B41F8",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2321A60",
+      "candidates": [
+        {
+          "offset": "0x2321A60",
+          "file_offset": "0x2325A60",
+          "anchor_offset": "0x231F8D7",
+          "anchor_file_offset": "0x23238D7",
+          "hash": "0xDFF0D417277B41F8",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_UILOG_CLEAR_ALL_ENTRIES",
+      "name": "_UILOG_CLEAR_ALL_ENTRIES",
+      "hash": "0xB95B4EA6B1EDF035",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2321910",
+      "candidates": [
+        {
+          "offset": "0x2321910",
+          "file_offset": "0x2325910",
+          "anchor_offset": "0x231F217",
+          "anchor_file_offset": "0x2323217",
+          "hash": "0xB95B4EA6B1EDF035",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_UILOG_MARK_MISSION_COMPLETED",
+      "name": "_UILOG_MARK_MISSION_COMPLETED",
+      "hash": "0xDE31D66D1E54C471",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x23215B0",
+      "candidates": [
+        {
+          "offset": "0x23215B0",
+          "file_offset": "0x23255B0",
+          "anchor_offset": "0x231E647",
+          "anchor_file_offset": "0x2322647",
+          "hash": "0xDE31D66D1E54C471",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_UILOG_GET_CACHED_OBJECTIVE",
+      "name": "_UILOG_GET_CACHED_OBJECTIVE",
+      "hash": "0x15A4461BEB788096",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2321B00",
+      "candidates": [
+        {
+          "offset": "0x2321B00",
+          "file_offset": "0x2325B00",
+          "anchor_offset": "0x231FF97",
+          "anchor_file_offset": "0x2323F97",
+          "hash": "0x15A4461BEB788096",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_HASH_OF_THIS_SCRIPT_NAME",
+      "name": "GET_HASH_OF_THIS_SCRIPT_NAME",
+      "hash": "0xBC2C927F5C264960",
+      "fallback_offset": null,
+      "status": "missing",
+      "offset": null,
+      "candidates": []
+    },
+    {
+      "id": "NAT_UNLOCK_SET_UNLOCKED",
+      "name": "UNLOCK_SET_UNLOCKED",
+      "hash": "0x1B7C5ADA8A6910A0",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x23429E0",
+      "candidates": [
+        {
+          "offset": "0x23429E0",
+          "file_offset": "0x23469E0",
+          "anchor_offset": "0x2341C27",
+          "anchor_file_offset": "0x2345C27",
+          "hash": "0x1B7C5ADA8A6910A0",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_UNLOCK_SET_VISIBLE",
+      "name": "UNLOCK_SET_VISIBLE",
+      "hash": "0x46B901A8ECDB5A61",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x2342B90",
+      "candidates": [
+        {
+          "offset": "0x2342B90",
+          "file_offset": "0x2346B90",
+          "anchor_offset": "0x2341F87",
+          "anchor_file_offset": "0x2345F87",
+          "hash": "0x46B901A8ECDB5A61",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_STAT_ID_SET_INT",
+      "name": "STAT_ID_SET_INT",
+      "hash": "0xA4DDF5DF95E65EEE",
+      "fallback_offset": "0x221B990",
+      "status": "resolved",
+      "offset": "0x221B990",
+      "candidates": [
+        {
+          "offset": "0x221B990",
+          "file_offset": "0x221F990",
+          "anchor_offset": "0x2211697",
+          "anchor_file_offset": "0x2215697",
+          "hash": "0xA4DDF5DF95E65EEE",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_STAT_ID_SET_BOOL",
+      "name": "STAT_ID_SET_BOOL",
+      "hash": "0x3B5107353267D7A1",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x221BAD0",
+      "candidates": [
+        {
+          "offset": "0x221BAD0",
+          "file_offset": "0x221FAD0",
+          "anchor_offset": "0x22119F7",
+          "anchor_file_offset": "0x22159F7",
+          "hash": "0x3B5107353267D7A1",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_COMPENDIUM_ANIMAL_SET_DISCOVERED",
+      "name": "COMPENDIUM_ANIMAL_SET_DISCOVERED",
+      "hash": "0x67F35C7C9F2BDCFE",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1DDCB50",
+      "candidates": [
+        {
+          "offset": "0x1DDCB50",
+          "file_offset": "0x1DE0B50",
+          "anchor_offset": "0x1DD9A27",
+          "anchor_file_offset": "0x1DDDA27",
+          "hash": "0x67F35C7C9F2BDCFE",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_COMPENDIUM_GET_NUM_ENTRIES_IN_SUBCATEGORY",
+      "name": "COMPENDIUM_GET_NUM_ENTRIES_IN_SUBCATEGORY",
+      "hash": "0xF58A0C0E086E8E36",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1DDC660",
+      "candidates": [
+        {
+          "offset": "0x1DDC660",
+          "file_offset": "0x1DE0660",
+          "anchor_offset": "0x1DD8CA7",
+          "anchor_file_offset": "0x1DDCCA7",
+          "hash": "0xF58A0C0E086E8E36",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_COMPENDIUM_GET_ENTRY_BY_INDEX_IN_SUBCATEGORY",
+      "name": "COMPENDIUM_GET_ENTRY_BY_INDEX_IN_SUBCATEGORY",
+      "hash": "0x5CEB63B2E3D9895F",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1DDC6D0",
+      "candidates": [
+        {
+          "offset": "0x1DDC6D0",
+          "file_offset": "0x1DE06D0",
+          "anchor_offset": "0x1DD8E57",
+          "anchor_file_offset": "0x1DDCE57",
+          "hash": "0x5CEB63B2E3D9895F",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_COMPENDIUM_ANIMAL_OBSERVED_BY_STAT_NAME",
+      "name": "COMPENDIUM_ANIMAL_OBSERVED_BY_STAT_NAME",
+      "hash": "0x725D52F26A5E9E10",
+      "fallback_offset": null,
+      "status": "missing",
+      "offset": null,
+      "candidates": []
+    },
+    {
+      "id": "NAT_IS_WAYPOINT_ACTIVE",
+      "name": "IS_WAYPOINT_ACTIVE",
+      "hash": "0x202B1BBFC6AB5EE4",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1F42AE0",
+      "candidates": [
+        {
+          "offset": "0x1F42AE0",
+          "file_offset": "0x1F46AE0",
+          "anchor_offset": "0x1F3C587",
+          "anchor_file_offset": "0x1F40587",
+          "hash": "0x202B1BBFC6AB5EE4",
+          "anchor_kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "NAT_GET_WAYPOINT_COORDS",
+      "name": "_GET_WAYPOINT_COORDS",
+      "hash": "0x29B30D07C3F7873B",
+      "fallback_offset": null,
+      "status": "resolved",
+      "offset": "0x1F42B10",
+      "candidates": [
+        {
+          "offset": "0x1F42B10",
+          "file_offset": "0x1F46B10",
+          "anchor_offset": "0x1F3C737",
+          "anchor_file_offset": "0x1F40737",
+          "hash": "0x29B30D07C3F7873B",
+          "anchor_kind": "primary"
+        }
+      ]
+    }
+  ]
+}
